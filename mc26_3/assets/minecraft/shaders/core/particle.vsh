@@ -19,7 +19,11 @@ layout(location = 1) in vec2 UV0;
 layout(location = 2) in vec4 Color;
 layout(location = 3) in ivec2 UV2;
 
+// not in the alpha-only transparency passes (OIT_ALPHA_ONLY), which only
+// draw alpha: from 26.4 they don't bind the light map at all, as vanilla's has it
+#ifndef OIT_ALPHA_ONLY
 uniform sampler2D Sampler2;
+#endif
 
 layout(location = 0) out float sphericalVertexDistance;
 layout(location = 1) out float cylindricalVertexDistance;
@@ -32,7 +36,11 @@ void main() {
     sphericalVertexDistance = fog_spherical_distance(Position);
     cylindricalVertexDistance = fog_cylindrical_distance(Position);
     texCoord0 = UV0;
+#ifndef OIT_ALPHA_ONLY
     vertexColor = Color * sample_lightmap(Sampler2, UV2);
+#else
+    vertexColor = Color;
+#endif
 
     if (farTerrain(FogRenderDistanceStart) && length(Position) > SERVER_VIEW_DISTANCE) {
         gl_Position = vec4(0.0);
