@@ -21,6 +21,9 @@
 #endif
 
 fireLayer = -1;
+#if defined(MCME_MC_26_4) && !defined(OIT)
+fireFar = false;
+#endif
 fireCentre = vec3(0.0);
 fireOrigin = vec3(0.0);
 fireTime = FIRE_SECONDS;
@@ -79,6 +82,25 @@ if (fireLayer >= 0) {
     if (fireLayer >= 1) {
         float behind = FIRE_RADIUS * FIRE_GLOW_DEPTH * (float(fireLayer) - 0.5) / float(FIRE_GLOW_LAYERS);
         corner *= (depth + behind) / depth;
+#if defined(MCME_MC_26_4) && !defined(OIT)
+        // Without Improved Transparency (OIT), 26.4 draws the clouds after
+        // translucent terrain, tested against its depth, so the glow's layers
+        // hid every cloud behind them. So they are drawn at the far plane
+        // instead (mcme_hook_vertex_end.glsl): the same pixels, still hidden
+        // by whatever is in front, but under every cloud. That's only safe
+        // where nothing can stand behind the glow, as it would then hide the
+        // glow too: while the camera is below all of it, so that every ray
+        // through it climbs on past the eye into the open sky (the tower's
+        // top, under the eye, hides its own back), and with no distant
+        // terrain mod. Higher up, close to the eye, it stays where it was:
+        // there it hides the clouds behind it, but still lights the spires.
+#ifdef MCME_SODIUM
+#define FIRE_FOG_START u_RenderFog.x
+#else
+#define FIRE_FOG_START FogRenderDistanceStart
+#endif
+        fireFar = !farTerrain(FIRE_FOG_START) && fireCentre.y > FIRE_RADIUS * FIRE_GLOW;
+#endif
     }
     Pos = (inverse(FIRE_MODELVIEW) * vec4(corner, 1.0)).xyz;
 }
