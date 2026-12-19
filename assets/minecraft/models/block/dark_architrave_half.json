@@ -4,7 +4,8 @@
 	"ambientocclusion": false,
 	"textures": {
 		"3": "block/smooth_stone_4",
-		"4": "block/amethyst_side"
+		"4": "block/amethyst_side",
+		"particle": "#4"
 	},
 	"elements": [
 		{

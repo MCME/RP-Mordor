@@ -1,6 +1,6 @@
 {
 	"credit": "Made with Blockbench",
-	"parent": "block/block/block",
+	"parent": "block/block",
 	"textures": {
 		"particle": "#base"
 	},

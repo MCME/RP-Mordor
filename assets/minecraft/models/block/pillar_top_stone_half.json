@@ -4,7 +4,8 @@
 	"ambientocclusion": false,
 	"textures": {
 		"3": "block/sponge",
-		"4": "block/red_mushroom_block_es"
+		"4": "block/red_mushroom_block_es",
+		"particle": "#4"
 	},
 	"elements": [
 		{
