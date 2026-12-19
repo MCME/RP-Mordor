@@ -2,7 +2,8 @@
 	"format_version": "1.21.6",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "block/wooden_crate_broken"
+		"1": "block/wooden_crate_broken",
+		"particle": "#1"
 	},
 	"elements": [
 		{
