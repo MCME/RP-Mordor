@@ -3200,20 +3200,6 @@
                 }
             },
             {
-                "threshold": 644,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_stone"
-                }
-            },
-            {
-                "threshold": 807,
-                "model": {
-                    "type": "model",
-                    "model": "block/vertical_slab_polished_andesite"
-                }
-            },
-            {
                 "threshold": 808,
                 "model": {
                     "type": "model",
@@ -3281,13 +3267,6 @@
                 "model": {
                     "type": "model",
                     "model": "block/scaffolding_1x1arch"
-                }
-            },
-            {
-                "threshold": 820,
-                "model": {
-                    "type": "model",
-                    "model": "block/acacia_door_1x3arch"
                 }
             },
             {
