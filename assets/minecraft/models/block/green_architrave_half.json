@@ -4,7 +4,8 @@
 	"ambientocclusion": false,
 	"textures": {
 		"3": "block/brown_mushroom_block_nsu",
-		"4": "block/brown_mushroom_block_ns_2"
+		"4": "block/brown_mushroom_block_ns_2",
+		"particle": "#3"
 	},
 	"elements": [
 		{
