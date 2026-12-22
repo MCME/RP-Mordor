@@ -1,8 +1,34 @@
 {
-  "parent": "special-model-loader:builtin/obj",
-  "flip_v": true,
-  "model": "mcme:models/block/rope_2wide_diag.obj",
-  "particle": "mcme:block/rope_2tall",
-  "ambientocclusion": false
-  
+	"ambientocclusion": false,
+	"texture_size": [32, 16],
+	"textures": {
+		"0": "mcme:block/rope_2tall",
+		"particle": "mcme:block/rope_2tall"
+	},
+	"elements": [
+		{
+			"from": [-5.9615, 7.4205, 11.4278],
+			"to": [13.6344, 8.9205, 12.9278],
+			"rotation": {"x": 39.2315, "y": 24.0948, "z": 63.4349, "origin": [3.8364, 8.1705, 12.1778]},
+			"faces": {
+				"north": {"uv": [9.798, 3, 0, 4], "texture": "#0"},
+				"south": {"uv": [0, 4, 9.798, 5], "texture": "#0"},
+				"west": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"up": {"uv": [0, 5, 9.798, 6], "texture": "#0"},
+				"down": {"uv": [0, 1, 9.798, 2], "texture": "#0"}
+			}
+		},
+		{
+			"from": [2.0385, 23.4205, 3.4278],
+			"to": [21.6344, 24.9205, 4.9278],
+			"rotation": {"x": 39.2315, "y": 24.0948, "z": 63.4349, "origin": [11.8364, 24.1705, 4.1778]},
+			"faces": {
+				"north": {"uv": [11.798, 3, 2.0, 4], "texture": "#0"},
+				"east": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"south": {"uv": [2.0, 4, 11.798, 5], "texture": "#0"},
+				"up": {"uv": [2.0, 5, 11.798, 6], "texture": "#0"},
+				"down": {"uv": [2.0, 1, 11.798, 2], "texture": "#0"}
+			}
+		}
+	]
 }

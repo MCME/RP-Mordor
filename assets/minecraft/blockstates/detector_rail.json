@@ -10,11 +10,11 @@
         ],
         "powered=false,shape=north_south": [
             {
-                "model": "block/rope_flat",
+                "model": "block/rope_flat_n",
                 "y": 90
             },
             {
-                "model": "block/rope_flat_2",
+                "model": "block/rope_flat_2_n",
                 "y": 90
             }
         ],
@@ -42,11 +42,11 @@
         },
         "powered=true,shape=ascending_north": [
             {
-                "model": "block/rope_flat",
+                "model": "block/rope_flat_n",
                 "y": 270
             },
             {
-                "model": "block/rope_flat_2",
+                "model": "block/rope_flat_2_n",
                 "y": 270
             }
         ],

@@ -129,7 +129,8 @@
             },
             "apply": {
                 "model": "block/nether_bricks_quarter_bottom",
-                "y": 90
+                "y": 90,
+                "uvlock": true
             }
         },
         {
@@ -141,7 +142,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/nether_bricks_quarter_bottom", "y":180
+                "model": "block/nether_bricks_quarter_bottom", "y":180, "uvlock": true
             }
         },
         {
@@ -154,7 +155,8 @@
             },
             "apply": {
                 "model": "block/nether_bricks_quarter_bottom",
-                "y": 270
+                "y": 270,
+                "uvlock": true
             }
         },
         {

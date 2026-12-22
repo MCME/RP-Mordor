@@ -2,63 +2,75 @@
   "variants": {
     "powered=false,half=lower,hinge=left,open=false,facing=east": {
       "model": "block/dark_oak_planks_half_slab_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=left,open=false,facing=south": {
       "model": "block/dark_oak_planks_half_slab_top"
     },
     "powered=false,half=lower,hinge=left,open=false,facing=west": {
       "model": "block/dark_oak_planks_half_slab_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=left,open=false,facing=north": {
       "model": "block/dark_oak_planks_half_slab_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=false,facing=east": {
       "model": "block/dark_oak_planks_half_slab",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=false,facing=south": {
       "model": "block/dark_oak_planks_half_slab"
     },
     "powered=false,half=lower,hinge=right,open=false,facing=west": {
       "model": "block/dark_oak_planks_half_slab",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=false,facing=north": {
       "model": "block/dark_oak_planks_half_slab",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=left,open=true,facing=east": {
       "model": "block/acacia_planks_half_slab"
     },
     "powered=false,half=lower,hinge=left,open=true,facing=south": {
       "model": "block/acacia_planks_half_slab",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=left,open=true,facing=west": {
       "model": "block/acacia_planks_half_slab",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=left,open=true,facing=north": {
       "model": "block/acacia_planks_half_slab",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=true,facing=east": {
       "model": "block/acacia_planks_half_slab_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=true,facing=south": {
       "model": "block/acacia_planks_half_slab_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=false,half=lower,hinge=right,open=true,facing=west": {
       "model": "block/acacia_planks_half_slab_top"
     },
     "powered=false,half=lower,hinge=right,open=true,facing=north": {
       "model": "block/acacia_planks_half_slab_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=false,half=upper,hinge=left,open=false,facing=east": {
       "model": "mcme:block/rope_2tall"
@@ -147,33 +159,39 @@
     ],
     "powered=true,half=lower,hinge=left,open=false,facing=east": {
       "model": "block/bamboo_planks_half_slab_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=left,open=false,facing=south": {
       "model": "block/bamboo_planks_half_slab_top"
     },
     "powered=true,half=lower,hinge=left,open=false,facing=west": {
       "model": "block/bamboo_planks_half_slab_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=left,open=false,facing=north": {
       "model": "block/bamboo_planks_half_slab_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=left,open=true,facing=east": {
       "model": "block/bamboo_planks_half_slab"
     },
     "powered=true,half=lower,hinge=left,open=true,facing=south": {
       "model": "block/bamboo_planks_half_slab",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=left,open=true,facing=west": {
       "model": "block/bamboo_planks_half_slab",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=left,open=true,facing=north": {
       "model": "block/bamboo_planks_half_slab",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "powered=true,half=lower,hinge=right,open=false,facing=north": [
       { "model": "minecraft:block/brown_mushroom_block_nu_trim" },

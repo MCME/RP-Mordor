@@ -2,11 +2,13 @@
   "variants": {
     "facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_bottom",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_bottom",
-	  "y": 270
+	  "y": 270,
+	  "uvlock": true
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_bottom",
@@ -14,31 +16,37 @@
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_bottom",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     }
 	,
     "facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_top"
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/stone_bricks_quarter_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_bottom",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_bottom",
-	  "y": 270
+	  "y": 270,
+	  "uvlock": true
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_bottom",
@@ -46,19 +54,23 @@
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_bottom",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_top",
-	  "y": 180
+	  "y": 180,
+	  "uvlock": true
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/bricks_quarter_top",
@@ -66,11 +78,13 @@
     },
     "facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_bottom",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_bottom",
-	  "y": 270
+	  "y": 270,
+	  "uvlock": true
     },
     "facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_bottom",
@@ -78,11 +92,13 @@
     },
     "facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_bottom",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
 	"facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
 	"facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_top",
@@ -90,19 +106,23 @@
     },
 	"facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
 	"facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/warped_wart_block_quarter_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
 	"facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_bottom",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
 	"facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_bottom",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
 	"facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_bottom",
@@ -110,19 +130,23 @@
     },
 	"facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_bottom",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
 	"facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
 	"facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
 	"facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
 	"facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dtrue,powered\u003dfalse": {
       "model": "minecraft:block/chiseled_tuff_bricks_quarter_top",
@@ -130,11 +154,13 @@
     },
 	"facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_bottom",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_bottom",
-	  "y": 270
+	  "y": 270,
+	  "uvlock": true
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_bottom",
@@ -142,22 +168,26 @@
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_bottom",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
 	"facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_top",
-      "y": 270
+      "y": 270,
+      "uvlock": true
     },
     "facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_top"
     },
     "facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_top",
-      "y": 90
+      "y": 90,
+      "uvlock": true
     },
     "facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dtrue": {
       "model": "minecraft:block/chiseled_resin_bricks_quarter_top",
-      "y": 180
+      "y": 180,
+      "uvlock": true
     },
 	"facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dtrue": {
       "model": "minecraft:block/fancy_banner_green",

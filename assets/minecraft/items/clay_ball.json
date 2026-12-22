@@ -3175,7 +3175,7 @@
                 "threshold": 518,
                 "model": {
                     "type": "model",
-                    "model": "block/invisible"
+                    "model": "item/invisible_bottom_slab"
                 }
             },
             {
@@ -4289,6 +4289,13 @@
                 "model": {
                     "type": "model",
                     "model": "block/smith_anvil"
+                }
+            },
+            {
+                "threshold": 968,
+                "model": {
+                    "type": "model",
+                    "model": "block/loam_gravel_heavy_mix"
                 }
             },
             {
@@ -5570,6 +5577,27 @@
                 "model": {
                     "type": "model",
                     "model": "block/green_architrave_half_down"
+                }
+            },
+            {
+                "threshold": 1232,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_netherite_block"
+                }
+            },
+            {
+                "threshold": 1234,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_cracked_nether_bricks"
+                }
+            },
+            {
+                "threshold": 1235,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_deepslate"
                 }
             }
         ]

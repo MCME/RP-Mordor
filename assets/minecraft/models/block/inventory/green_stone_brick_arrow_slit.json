@@ -2,8 +2,8 @@
 	"credit": "Made with Blockbench",
 	"parent": "block/block",
 	"textures": {
-		"0": "block/warped_wart_block",
-		"particle": "block/warped_wart_block"
+		"0": "block/chiseled_resin_bricks",
+		"particle": "block/chiseled_resin_bricks"
 	},
 	"elements": [
 		{

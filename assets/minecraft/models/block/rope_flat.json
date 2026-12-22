@@ -1,5 +1,6 @@
 {
 	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
 	"textures": {
 		"0": "block/rope",
 		"particle": "block/rope"
@@ -8,7 +9,7 @@
 		{
 			"from": [0, -0.75, 15.25],
 			"to": [16, 0.75, 16.75],
-			"rotation": {"angle": 0, "axis": "z", "origin": [8, 8, 8]},
+			"rotation": {"angle": 0, "axis": "x", "origin": [8, 0, 16]},
 			"faces": {
 				"north": {"uv": [6, 0, 7, 14], "rotation": 90, "texture": "#0"},
 				"east": {"uv": [6, 8, 7, 9], "rotation": 270, "texture": "#0"},
