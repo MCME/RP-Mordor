@@ -19,7 +19,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/pillar_top_stone_half", "y":90}
+	  {"model": "minecraft:block/pillar_top_stone_half_west"}
 	  ]
       },
       {
@@ -30,7 +30,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/pillar_top_stone_half", "y":180}
+	  {"model": "minecraft:block/pillar_top_stone_half_north"}
 	  ]
       },
       {
@@ -41,7 +41,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/pillar_top_stone_half", "y":270}
+	  {"model": "minecraft:block/pillar_top_stone_half_east"}
 	  ]
       },
       {
@@ -120,7 +120,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half", "y":90}
+	  {"model": "minecraft:block/green_architrave_half_west"}
 	  ]
       },
       {
@@ -131,7 +131,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half", "y":180}
+	  {"model": "minecraft:block/green_architrave_half_north"}
 	  ]
       },
       {
@@ -142,7 +142,7 @@
           "powered": "false"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half", "y":270}
+	  {"model": "minecraft:block/green_architrave_half_east"}
 	  ]
       },
       {
@@ -197,7 +197,7 @@
           "powered": "true"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half_down", "y":180}
+	  {"model": "minecraft:block/green_architrave_half_down_north"}
 	  ]
       },
       {
@@ -208,7 +208,7 @@
           "powered": "true"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half_down", "y":270}
+	  {"model": "minecraft:block/green_architrave_half_down_east"}
 	  ]
       },
       {
@@ -230,7 +230,7 @@
           "powered": "true"
         },
         "apply": [
-	  {"model": "minecraft:block/green_architrave_half_down", "y":90}
+	  {"model": "minecraft:block/green_architrave_half_down_west"}
 	  ]
       },
       {

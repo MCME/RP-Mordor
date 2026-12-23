@@ -2,7 +2,7 @@
 	"parent": "block/rim_parent",
 	"textures": {
 	  "1": "block/brown_mushroom_block_nu_extended",
-	  "2": "block/brown_mushroom_block_nu_2"
+	  "2": "block/brown_mushroom_block_nu_2_smooth"
 	}
   }
   

@@ -326,9 +326,8 @@
                 "powered": "true"
             },
             "apply": {
-                "model": "block/dark_architrave_half",
-                "uvlock": false,
-                "y": 90
+                "model": "block/dark_architrave_half_west",
+                "uvlock": false
             }
         },
         {
@@ -339,9 +338,8 @@
                 "powered": "true"
             },
             "apply": {
-                "model": "block/dark_architrave_half",
-                "uvlock": false,
-                "y": 180
+                "model": "block/dark_architrave_half_north",
+                "uvlock": false
             }
         },
         {
@@ -352,9 +350,8 @@
                 "powered": "true"
             },
             "apply": {
-                "model": "block/dark_architrave_half",
-                "uvlock": false,
-                "y": 270
+                "model": "block/dark_architrave_half_east",
+                "uvlock": false
             }
         },
         {

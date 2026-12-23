@@ -1,0 +1,8 @@
+{
+    "parent": "block/pillar_top_half_blackest_quarter_west",
+    "textures": {
+        "3": "block/light_architrave_smooth_tile",
+        "4": "block/light_architrave_carved",
+        "particle": "block/light_architrave_smooth"
+    }
+}

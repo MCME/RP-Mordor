@@ -55,52 +55,52 @@
             "y": 270
         },
         "facing=north,half=bottom,open=false,powered=true": {
-            "model": "mcme:block/catwalk_45_angled_3"
+            "model": "block/catwalk_45_angled_3"
         },
         "facing=south,half=bottom,open=false,powered=true": {
-            "model": "mcme:block/catwalk_45_angled_3", "y":90
+            "model": "block/catwalk_45_angled_3", "y":90
         },
         "facing=east,half=bottom,open=false,powered=true": {
-            "model": "mcme:block/catwalk_45_angled_3", "y":180
+            "model": "block/catwalk_45_angled_3", "y":180
         },
         "facing=west,half=bottom,open=false,powered=true": {
-            "model": "mcme:block/catwalk_45_angled_3", "y":270
+            "model": "block/catwalk_45_angled_3", "y":270
         },
         "facing=north,half=top,open=false,powered=true": [
             {
-                "model": "mcme:block/wooden_catwalk_wide",
+                "model": "block/wooden_catwalk_wide",
                 "y": 90
             },
             {
-                "model": "mcme:block/wooden_catwalk_wide_2",
+                "model": "block/wooden_catwalk_wide_2",
                 "y": 90
             }
         ],
         "facing=south,half=top,open=false,powered=true": [
             {
-                "model": "mcme:block/wooden_catwalk_wide",
+                "model": "block/wooden_catwalk_wide",
                 "y": 180
             },
             {
-                "model": "mcme:block/wooden_catwalk_wide_2",
+                "model": "block/wooden_catwalk_wide_2",
                 "y": 180
             }
         ],
         "facing=east,half=top,open=false,powered=true": [
             {
-                "model": "mcme:block/wooden_catwalk_wide"
+                "model": "block/wooden_catwalk_wide"
             },
             {
-                "model": "mcme:block/wooden_catwalk_wide_2"
+                "model": "block/wooden_catwalk_wide_2"
             }
         ],
         "facing=west,half=top,open=false,powered=true": [
             {
-                "model": "mcme:block/wooden_catwalk_wide",
+                "model": "block/wooden_catwalk_wide",
                 "y": 270
             },
             {
-                "model": "mcme:block/wooden_catwalk_wide_2",
+                "model": "block/wooden_catwalk_wide_2",
                 "y": 270
             }
         ],

@@ -26,9 +26,9 @@
             }
         ],
         "type=double": [
-            {
-                "model": "block/replace"
-            }
+            { "model": "block/jade_framing" },
+            { "model": "block/jade_framing_2" },
+            { "model": "block/jade_framing_3" }
         ]
     }
 }

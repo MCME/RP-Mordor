@@ -1,8 +1,8 @@
 {
   "parent": "block/vertical_slab",
   "textures": {
-    "bottom": "block/brown_mushroom_block_neswd",
-    "top": "block/brown_mushroom_block_neswd",
+    "bottom": "block/brown_mushroom_block_neswd_smooth",
+    "top": "block/brown_mushroom_block_neswd_smooth",
     "side": "block/polished_basalt"
   }
 }

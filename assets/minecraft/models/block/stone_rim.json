@@ -2,7 +2,7 @@
 	"parent": "block/rim_parent",
 	"textures": {
 	  "1": "block/gray_architrave_top",
-	  "2": "block/wet_sponge"
+	  "2": "block/light_architrave_smooth"
 	}
   }
   

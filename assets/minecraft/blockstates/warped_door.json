@@ -73,18 +73,18 @@
       "uvlock": true
     },
     "powered=false,half=upper,hinge=left,open=false,facing=east": {
-      "model": "mcme:block/rope_2tall"
+      "model": "block/rope_2tall"
     },
     "powered=false,half=upper,hinge=left,open=false,facing=south": {
-      "model": "mcme:block/rope_2tall",
+      "model": "block/rope_2tall",
       "y": 90
     },
     "powered=false,half=upper,hinge=left,open=false,facing=west": {
-      "model": "mcme:block/rope_2tall",
+      "model": "block/rope_2tall",
       "y": 180
     },
     "powered=false,half=upper,hinge=left,open=false,facing=north": {
-      "model": "mcme:block/rope_2tall",
+      "model": "block/rope_2tall",
       "y": 270
     },
     "powered=false,half=upper,hinge=right,open=false,facing=east": {
@@ -103,19 +103,19 @@
       "model": "minecraft:block/rope_asc_right"
     },
     "powered=false,half=upper,hinge=left,open=true,facing=west": {
-      "model": "mcme:block/rope_2tall_right",
+      "model": "block/rope_2tall_right",
       "y": 90
     },
     "powered=false,half=upper,hinge=left,open=true,facing=north": {
-      "model": "mcme:block/rope_2tall_right",
+      "model": "block/rope_2tall_right",
       "y": 180
     },
     "powered=false,half=upper,hinge=left,open=true,facing=east": {
-      "model": "mcme:block/rope_2tall_right",
+      "model": "block/rope_2tall_right",
       "y": 270
     },
     "powered=false,half=upper,hinge=left,open=true,facing=south": {
-      "model": "mcme:block/rope_2tall_right"
+      "model": "block/rope_2tall_right"
     },
     "powered=false,half=upper,hinge=right,open=true,facing=east": [
       { "model": "minecraft:block/fish_1", "y": 180 },

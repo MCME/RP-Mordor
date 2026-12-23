@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent_2",
+  "textures": {
+    "1": "block/sage_rim_top",
+    "2": "block/sage_architrave_smooth_2"
+  }
+}

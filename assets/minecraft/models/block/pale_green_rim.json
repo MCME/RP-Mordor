@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent",
+  "textures": {
+    "1": "block/pale_green_rim_top",
+    "2": "block/brown_mushroom_block_nsu_smooth"
+  }
+}

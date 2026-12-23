@@ -1,8 +1,8 @@
 {
-	"parent": "block/pillar_top_dark_green",
-	"textures": {
-		"2": "block/dark_architrave_smooth",
-		"3": "block/dark_architrave_carved",
-		"particle": "block/dark_architrave_smooth"
-	}
+    "parent": "block/pillar_top_dark_green",
+    "textures": {
+        "2": "block/dark_architrave_smooth_tile",
+        "3": "block/dark_architrave_carved",
+        "particle": "block/dark_architrave_smooth"
+    }
 }

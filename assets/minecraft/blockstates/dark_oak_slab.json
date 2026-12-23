@@ -14,9 +14,11 @@
                 "model": "block/dark_oak_planks_slab_4"
             }
         ],
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
+        "type=double": [
+            { "model": "block/dark_brick_framing" },
+            { "model": "block/dark_brick_framing_2" },
+            { "model": "block/dark_brick_framing_3" }
+        ],
         "type=top": [
             {
                 "model": "block/dark_oak_planks_slab", "x":180

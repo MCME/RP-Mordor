@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "minecraft:block/sage_architrave_smooth",
+    "side": "minecraft:block/sage_pillar"
+  }
+}

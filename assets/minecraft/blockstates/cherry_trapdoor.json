@@ -1,76 +1,76 @@
 {
     "variants": {
         "facing=east,half=bottom,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "y": 90
+            "model": "block/trapdoor_pale_green_cobblestone_bottom"
         },
-        "facing=east,half=bottom,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 90
+        "facing=east,half=bottom,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_west"
+        },
+        "facing=east,half=bottom,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_west"
         },
         "facing=east,half=top,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 180,
-            "y": 90
+            "model": "block/trapdoor_pale_green_cobblestone_top"
         },
-        "facing=east,half=top,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 90
+        "facing=east,half=top,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_down_west"
+        },
+        "facing=east,half=top,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_down_west"
         },
         "facing=north,half=bottom,open=false": {
-            "model": "minecraft:block/replace_thin_slab"
+            "model": "block/trapdoor_very_black_cobblestone_bottom"
         },
-        "facing=north,half=bottom,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90
+        "facing=north,half=bottom,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half"
+        },
+        "facing=north,half=bottom,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half"
         },
         "facing=north,half=top,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 180
+            "model": "block/trapdoor_very_black_cobblestone_top"
         },
-        "facing=north,half=top,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90
+        "facing=north,half=top,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_down"
+        },
+        "facing=north,half=top,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_down"
         },
         "facing=south,half=bottom,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "y": 180
+            "model": "block/trapdoor_sage_cobblestone_bottom"
         },
-        "facing=south,half=bottom,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 180
+        "facing=south,half=bottom,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_north"
+        },
+        "facing=south,half=bottom,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_north"
         },
         "facing=south,half=top,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 180,
-            "y": 180
+            "model": "block/trapdoor_sage_cobblestone_top"
         },
-        "facing=south,half=top,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 180
+        "facing=south,half=top,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_down_north"
+        },
+        "facing=south,half=top,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_down_north"
         },
         "facing=west,half=bottom,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "y": 270
+            "model": "block/trapdoor_jade_cobblestone_bottom"
         },
-        "facing=west,half=bottom,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 270
+        "facing=west,half=bottom,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_east"
+        },
+        "facing=west,half=bottom,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_east"
         },
         "facing=west,half=top,open=false": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 180,
-            "y": 270
+            "model": "block/trapdoor_jade_cobblestone_top"
         },
-        "facing=west,half=top,open=true": {
-            "model": "minecraft:block/replace_thin_slab",
-            "x": 90,
-            "y": 270
+        "facing=west,half=top,open=true,powered=false": {
+            "model": "minecraft:block/sage_architrave_half_down_east"
+        },
+        "facing=west,half=top,open=true,powered=true": {
+            "model": "minecraft:block/jade_architrave_half_down_east"
         }
     }
 }

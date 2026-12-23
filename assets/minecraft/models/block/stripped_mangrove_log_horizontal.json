@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "minecraft:block/jade_architrave_smooth",
+    "side": "minecraft:block/jade_pillar"
+  }
+}

@@ -1,44 +1,29 @@
 {
     "variants": {
         "type=bottom": [
-            {
-                "model": "block/replace_slab"
-            }
-        ],
-        "type=top": [
-            {
-                "model": "block/replace_slab",
-                "x": 180
-            }
+            {"model": "block/jade_cobblestone_slab"},
+            {"model": "block/jade_cobblestone_slab_2"},
+            {"model": "block/jade_cobblestone_slab_3"},
+            {"model": "block/jade_cobblestone_slab_4"},
+            {"model": "block/jade_cobblestone_slab_5"}
         ],
         "type=double": [
-            {
-                "model": "block/double_slab_planks_jungle_1"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_2"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_3"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_4"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_5"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_6"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_7"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_8"
-            },
-            {
-                "model": "block/double_slab_planks_jungle_9"
-            }
+            {"model": "block/double_slab_planks_jungle_1"},
+            {"model": "block/double_slab_planks_jungle_2"},
+            {"model": "block/double_slab_planks_jungle_3"},
+            {"model": "block/double_slab_planks_jungle_4"},
+            {"model": "block/double_slab_planks_jungle_5"},
+            {"model": "block/double_slab_planks_jungle_6"},
+            {"model": "block/double_slab_planks_jungle_7"},
+            {"model": "block/double_slab_planks_jungle_8"},
+            {"model": "block/double_slab_planks_jungle_9"}
+        ],
+        "type=top": [
+            {"model": "block/jade_cobblestone_slab", "x": 180},
+            {"model": "block/jade_cobblestone_slab_2", "x": 180},
+            {"model": "block/jade_cobblestone_slab_3", "x": 180},
+            {"model": "block/jade_cobblestone_slab_4", "x": 180},
+            {"model": "block/jade_cobblestone_slab_5", "x": 180}
         ]
     }
 }

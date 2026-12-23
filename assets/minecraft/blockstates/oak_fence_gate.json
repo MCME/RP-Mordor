@@ -457,8 +457,7 @@
             },
             "apply": [
                 {
-                    "model": "block/pillar_top_half_dark_gray",
-                    "y": 90
+                    "model": "block/pillar_top_half_dark_gray_west"
                 }
             ]
         },
@@ -471,8 +470,7 @@
             },
             "apply": [
                 {
-                    "model": "block/pillar_top_half_dark_gray",
-                    "y": 180
+                    "model": "block/pillar_top_half_dark_gray_north"
                 }
             ]
         },
@@ -485,8 +483,7 @@
             },
             "apply": [
                 {
-                    "model": "block/pillar_top_half_dark_gray",
-                    "y": 270
+                    "model": "block/pillar_top_half_dark_gray_east"
                 }
             ]
         }

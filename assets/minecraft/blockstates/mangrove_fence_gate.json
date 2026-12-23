@@ -116,16 +116,13 @@
             "model": "block/pillar_top_half_blackest"
         },
         "facing=east,in_wall=true,open=true,powered=true": {
-            "model": "block/pillar_top_half_blackest",
-            "y": 90
+            "model": "block/pillar_top_half_blackest_west"
         },
         "facing=south,in_wall=true,open=true,powered=true": {
-            "model": "block/pillar_top_half_blackest",
-            "y": 180
+            "model": "block/pillar_top_half_blackest_north"
         },
         "facing=west,in_wall=true,open=true,powered=true": {
-            "model": "block/pillar_top_half_blackest",
-            "y": 270
+            "model": "block/pillar_top_half_blackest_east"
         },
         "facing=east,in_wall=false,open=false,powered=true": {
             "model": "mcme:block/blade1x1",

@@ -174,16 +174,13 @@
         ],
         "north=false,east=true,south=false,west=true,up=true,down=true": [
             {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_ewud"
             },
             {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_ewud_2"
             },
             {
-                "model": "block/replace"
-            },
-            {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_ewud_3"
             }
         ],
         "north=false,east=true,south=true,west=false,up=false,down=false": [
@@ -489,13 +486,13 @@
         ],
         "north=true,east=true,south=true,west=false,up=false,down=false": [
             {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_nes"
             },
             {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_nes_2"
             },
             {
-                "model": "block/replace"
+                "model": "block/brown_mushroom_block_nes_3"
             }
         ],
         "north=true,east=true,south=true,west=false,up=false,down=true": [
@@ -522,7 +519,10 @@
         ],
         "north=true,east=true,south=true,west=false,up=true,down=true": [
             {
-                "model": "block/replace"
+                "model": "block/jade_horizontal_deco"
+            },
+            {
+                "model": "block/jade_horizontal_deco_2"
             }
         ],
         "north=true,east=true,south=true,west=true,up=false,down=false": [

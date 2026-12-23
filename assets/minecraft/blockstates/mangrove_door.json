@@ -1,124 +1,124 @@
 {
     "variants": {
         "facing=east,half=lower,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/trapdoor_very_black_cobblestone_open",
+            "y": 90
         },
         "facing=east,half=lower,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/vertical_slab_very_black_cobblestone",
+            "y": 180
         },
         "facing=east,half=lower,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/trapdoor_pale_green_cobblestone_open",
+            "y": 90
         },
         "facing=east,half=lower,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/vertical_slab_pale_green_cobblestone"
         },
         "facing=east,half=upper,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/trapdoor_sage_cobblestone_open",
+            "y": 90
         },
         "facing=east,half=upper,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/vertical_slab_sage_cobblestone",
+            "y": 180
         },
         "facing=east,half=upper,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/trapdoor_jade_cobblestone_open",
+            "y": 90
         },
         "facing=east,half=upper,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/vertical_slab_jade_cobblestone"
         },
         "facing=north,half=lower,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/trapdoor_very_black_cobblestone_open"
         },
         "facing=north,half=lower,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/vertical_slab_very_black_cobblestone",
+            "y": 90
         },
         "facing=north,half=lower,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/trapdoor_pale_green_cobblestone_open"
         },
         "facing=north,half=lower,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
+            "model": "block/vertical_slab_pale_green_cobblestone",
+            "y": 270
         },
         "facing=north,half=upper,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/trapdoor_sage_cobblestone_open"
         },
         "facing=north,half=upper,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/vertical_slab_sage_cobblestone",
+            "y": 90
         },
         "facing=north,half=upper,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/trapdoor_jade_cobblestone_open"
         },
         "facing=north,half=upper,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
+            "model": "block/vertical_slab_jade_cobblestone",
+            "y": 270
         },
         "facing=south,half=lower,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/trapdoor_very_black_cobblestone_open",
+            "y": 180
         },
         "facing=south,half=lower,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
+            "model": "block/vertical_slab_very_black_cobblestone",
+            "y": 270
         },
         "facing=south,half=lower,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/trapdoor_pale_green_cobblestone_open",
+            "y": 180
         },
         "facing=south,half=lower,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/vertical_slab_pale_green_cobblestone",
+            "y": 90
         },
         "facing=south,half=upper,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/trapdoor_sage_cobblestone_open",
+            "y": 180
         },
         "facing=south,half=upper,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
+            "model": "block/vertical_slab_sage_cobblestone",
+            "y": 270
         },
         "facing=south,half=upper,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/trapdoor_jade_cobblestone_open",
+            "y": 180
         },
         "facing=south,half=upper,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused"
+            "model": "block/vertical_slab_jade_cobblestone",
+            "y": 90
         },
         "facing=west,half=lower,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
+            "model": "block/trapdoor_very_black_cobblestone_open",
+            "y": 270
         },
         "facing=west,half=lower,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 270
+            "model": "block/vertical_slab_very_black_cobblestone"
         },
         "facing=west,half=lower,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
-        },
-        "facing=west,half=lower,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
-        },
-        "facing=west,half=upper,hinge=left,open=false": {
-            "model": "minecraft:block/door_unused",
-            "y": 180
-        },
-        "facing=west,half=upper,hinge=left,open=true": {
-            "model": "minecraft:block/door_unused",
+            "model": "block/trapdoor_pale_green_cobblestone_open",
             "y": 270
         },
-        "facing=west,half=upper,hinge=right,open=false": {
-            "model": "minecraft:block/door_unused",
+        "facing=west,half=lower,hinge=right,open=true": {
+            "model": "block/vertical_slab_pale_green_cobblestone",
             "y": 180
         },
+        "facing=west,half=upper,hinge=left,open=false": {
+            "model": "block/trapdoor_sage_cobblestone_open",
+            "y": 270
+        },
+        "facing=west,half=upper,hinge=left,open=true": {
+            "model": "block/vertical_slab_sage_cobblestone"
+        },
+        "facing=west,half=upper,hinge=right,open=false": {
+            "model": "block/trapdoor_jade_cobblestone_open",
+            "y": 270
+        },
         "facing=west,half=upper,hinge=right,open=true": {
-            "model": "minecraft:block/door_unused",
-            "y": 90
+            "model": "block/vertical_slab_jade_cobblestone",
+            "y": 180
         }
     }
 }

@@ -1,18 +1,21 @@
 {
     "variants": {
-        "type=double": [
-            {
-                "model": "block/replace"
-            }
-        ],
-        "type=top": {
-            "model": "block/replace_slab",
-            "x": 180
-        },
         "type=bottom": [
-            {
-                "model": "block/replace_slab"
-            }
+            {"model": "block/very_black_cobblestone_slab"},
+            {"model": "block/very_black_cobblestone_slab_2"},
+            {"model": "block/very_black_cobblestone_slab_3"},
+            {"model": "block/very_black_cobblestone_slab_4"},
+            {"model": "block/very_black_cobblestone_slab_5"}
+        ],
+        "type=double": [
+            {"model": "block/replace"}
+        ],
+        "type=top": [
+            {"model": "block/very_black_cobblestone_slab", "x": 180},
+            {"model": "block/very_black_cobblestone_slab_2", "x": 180},
+            {"model": "block/very_black_cobblestone_slab_3", "x": 180},
+            {"model": "block/very_black_cobblestone_slab_4", "x": 180},
+            {"model": "block/very_black_cobblestone_slab_5", "x": 180}
         ]
     }
 }

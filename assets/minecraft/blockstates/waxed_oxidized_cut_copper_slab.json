@@ -14,9 +14,11 @@
                 "model": "block/lapis_slab_4"
             }
         ],
-		 "type=double": {
-            "model": "minecraft:block/replace"
-        },
+		 "type=double": [
+		 	{ "model": "block/very_black_framing" },
+		 	{ "model": "block/very_black_framing_2" },
+		 	{ "model": "block/very_black_framing_3" }
+		 ],
         "type=top": [
             {
                 "model": "block/lapis_slab",

@@ -153,10 +153,7 @@
                 "open": "true",
                 "powered": "false"
             },
-            "apply": {
-                "model": "block/replace_vertical_slab",
-                "uvlock": true
-            }
+            "apply": {"model": "block/vertical_slab_sage_pillar"}
         },
         {
             "when": {
@@ -165,11 +162,7 @@
                 "open": "true",
                 "powered": "false"
             },
-            "apply": {
-                "model": "block/replace_vertical_slab",
-                "uvlock": true,
-                "y": 90
-            }
+            "apply": {"model": "block/vertical_slab_sage_pillar", "y": 90}
         },
         {
             "when": {
@@ -178,11 +171,7 @@
                 "open": "true",
                 "powered": "false"
             },
-            "apply": {
-                "model": "block/replace_vertical_slab",
-                "uvlock": true,
-                "y": 180
-            }
+            "apply": {"model": "block/vertical_slab_sage_pillar", "y": 180}
         },
         {
             "when": {
@@ -191,11 +180,7 @@
                 "open": "true",
                 "powered": "false"
             },
-            "apply": {
-                "model": "block/replace_vertical_slab",
-                "uvlock": true,
-                "y": 270
-            }
+            "apply": {"model": "block/vertical_slab_sage_pillar", "y": 270}
         },
         {
             "when": {

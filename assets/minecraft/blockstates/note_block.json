@@ -518,12 +518,10 @@
             }
         ],
         "instrument=snare,note=0,powered=false,": {
-            "model": "block/hopper_light_gray_architrave",
-            "y": 270
+            "model": "block/hopper_light_gray_architrave"
         },
         "instrument=snare,note=1,powered=false,": {
-            "model": "block/dark_architrave",
-            "y": 270
+            "model": "block/dark_architrave"
         },
         "instrument=snare,note=2,powered=false,": {
             "model": "block/replace_tile_entity",
@@ -597,24 +595,31 @@
             "y": 270
         },
 		"instrument=hat,note=4,powered=false,": {
-            "model": "block/pillar_top_blackest",
-            "y": 270
+            "model": "block/pillar_top_blackest"
         },
 		"instrument=hat,note=5,powered=false,": {
-            "model": "block/pillar_top_black",
-            "y": 270
+            "model": "block/pillar_top_black"
         },
 		"instrument=hat,note=6,powered=false,": {
-            "model": "block/pillar_top_dark_gray",
-            "y": 270
+            "model": "block/pillar_top_dark_gray"
         },
 		"instrument=hat,note=7,powered=false,": {
-            "model": "block/pillar_top_dark_green",
-            "y": 270
+            "model": "block/pillar_top_dark_green"
         },
 		"instrument=hat,note=8,powered=false,": {
-            "model": "block/pillar_top_dark_green",
-            "x":180, "y": 270
+            "model": "block/pillar_top_dark_green_down"
+        },
+		"instrument=hat,note=9,powered=false,": {
+            "model": "block/sage_architrave"
+        },
+		"instrument=hat,note=10,powered=false,": {
+            "model": "block/sage_architrave_down"
+        },
+		"instrument=hat,note=11,powered=false,": {
+            "model": "block/jade_architrave"
+        },
+		"instrument=hat,note=12,powered=false,": {
+            "model": "block/jade_architrave_down"
         }
     }
 }

@@ -14,9 +14,11 @@
                 "model": "block/chiseled_tuff_brick_slab_4"
             }
         ],
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
+        "type=double": [
+            { "model": "block/sage_framing" },
+            { "model": "block/sage_framing_2" },
+            { "model": "block/sage_framing_3" }
+        ],
         "type=top": [
             {
                 "model": "block/chiseled_tuff_brick_slab",

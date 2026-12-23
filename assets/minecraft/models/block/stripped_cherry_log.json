@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "block/sage_architrave_smooth",
+        "side": "block/sage_pillar"
+    }
+}

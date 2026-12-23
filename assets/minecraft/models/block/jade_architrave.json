@@ -1,0 +1,8 @@
+{
+    "parent": "block/pillar_top_dark_green",
+    "textures": {
+        "2": "block/jade_architrave_smooth_2_tile",
+        "3": "block/jade_horizontal_deco",
+        "particle": "block/jade_architrave_smooth_2"
+    }
+}

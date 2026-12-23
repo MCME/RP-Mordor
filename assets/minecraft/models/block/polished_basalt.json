@@ -1,7 +1,7 @@
 {
     "parent": "block/cube_column",
     "textures": {
-        "end": "block/brown_mushroom_block_neswd",
+        "end": "block/brown_mushroom_block_neswd_smooth",
         "side": "block/polished_basalt"
     }
 }

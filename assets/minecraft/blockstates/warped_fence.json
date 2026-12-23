@@ -1,57 +1,73 @@
 {
     "multipart": [
-        
         {
-            "apply": {
-                "model": "minecraft:block/replace_fence",
-                "uvlock": true
-            },
+            "when": {"north": false, "east": true, "south": true, "west": false},
+            "apply": {"model": "block/jade_architrave_quarter"}
+        },
+        {
+            "when": {"north": false, "east": false, "south": true, "west": true},
+            "apply": {"model": "block/jade_architrave_quarter_west"}
+        },
+        {
+            "when": {"north": true, "east": false, "south": false, "west": true},
+            "apply": {"model": "block/jade_architrave_quarter_north"}
+        },
+        {
+            "when": {"north": true, "east": true, "south": false, "west": false},
+            "apply": {"model": "block/jade_architrave_quarter_east"}
+        },
+        {
+            "apply": {"model": "minecraft:block/replace_fence", "uvlock": true},
             "when": {
-                "north": "true"
+                "OR": [
+                    {"north": true, "south": true},
+                    {"north": true, "east": true, "west": true},
+                    {"north": true, "east": false, "west": false}
+                ]
             }
         },
         {
-            "apply": {
-                "model": "minecraft:block/replace_fence",
-                "uvlock": true,
-                "y": 90
-            },
+            "apply": {"model": "minecraft:block/replace_fence", "uvlock": true, "y": 90},
             "when": {
-                "east": "true"
+                "OR": [
+                    {"east": true, "west": true},
+                    {"east": true, "north": true, "south": true},
+                    {"east": true, "north": false, "south": false}
+                ]
             }
         },
         {
-            "apply": {
-                "model": "minecraft:block/replace_fence",
-                "uvlock": true,
-                "y": 180
-            },
+            "apply": {"model": "minecraft:block/replace_fence", "uvlock": true, "y": 180},
             "when": {
-                "south": "true"
+                "OR": [
+                    {"south": true, "north": true},
+                    {"south": true, "east": true, "west": true},
+                    {"south": true, "east": false, "west": false}
+                ]
             }
         },
         {
-            "apply": {
-                "model": "minecraft:block/replace_fence",
-                "uvlock": true,
-                "y": 270
-            },
+            "apply": {"model": "minecraft:block/replace_fence", "uvlock": true, "y": 270},
             "when": {
-                "west": "true"
+                "OR": [
+                    {"west": true, "east": true},
+                    {"west": true, "north": true, "south": true},
+                    {"west": true, "north": false, "south": false}
+                ]
             }
         },
-		{
-      "apply": [
-	  { "model": "block/burnt_tree_trunk_thin" },
-      { "model": "block/burnt_tree_trunk_thin", "y": 90 },
-      { "model": "block/burnt_tree_trunk_thin", "y": 180 },
-      { "model": "block/burnt_tree_trunk_thin", "y": 270 },
-	  { "model": "block/burnt_tree_trunk_thin_2" },
-      { "model": "block/burnt_tree_trunk_thin_2", "y": 90 },
-      { "model": "block/burnt_tree_trunk_thin_2", "y": 180 },
-      { "model": "block/burnt_tree_trunk_thin_2", "y": 270 }
-	  ],
-      "when": {"north": "false", "east": "false", "south": "false", "west": "false"}
-    }
+        {
+            "apply": [
+                {"model": "block/burnt_tree_trunk_thin"},
+                {"model": "block/burnt_tree_trunk_thin", "y": 90},
+                {"model": "block/burnt_tree_trunk_thin", "y": 180},
+                {"model": "block/burnt_tree_trunk_thin", "y": 270},
+                {"model": "block/burnt_tree_trunk_thin_2"},
+                {"model": "block/burnt_tree_trunk_thin_2", "y": 90},
+                {"model": "block/burnt_tree_trunk_thin_2", "y": 180},
+                {"model": "block/burnt_tree_trunk_thin_2", "y": 270}
+            ],
+            "when": {"north": "false", "east": "false", "south": "false", "west": "false"}
+        }
     ]
 }
