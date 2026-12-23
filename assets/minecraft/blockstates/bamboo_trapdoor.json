@@ -77,7 +77,7 @@
 		{ "model": "minecraft:block/trapdoor_chiseled_resin_bricks_bottom_4", "x":180 }
 		],
         "facing=east,half=bottom,open=false,powered=false": {
-            "model": "mcme:block/catwalk_angled_3",
+            "model": "block/catwalk_angled_3",
             "y": 90
         },
         "facing=east,half=bottom,open=true,powered=false": {
@@ -95,7 +95,7 @@
             "y": 90
         },
         "facing=north,half=bottom,open=false,powered=false": {
-            "model": "mcme:block/catwalk_angled_3"
+            "model": "block/catwalk_angled_3"
         },
         "facing=north,half=bottom,open=true,powered=false": {
             "model": "minecraft:block/replace_thin_slab",
@@ -110,7 +110,7 @@
             "x": 90
         },
         "facing=south,half=bottom,open=false,powered=false": {
-            "model": "mcme:block/catwalk_angled_3",
+            "model": "block/catwalk_angled_3",
             "y": 180
         },
         "facing=south,half=bottom,open=true,powered=false": {
@@ -129,7 +129,7 @@
             "y": 180
         },
         "facing=west,half=bottom,open=false,powered=false": {
-            "model": "mcme:block/catwalk_angled_3",
+            "model": "block/catwalk_angled_3",
             "y": 270
         },
         "facing=west,half=bottom,open=true,powered=false": {

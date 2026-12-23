@@ -1,14 +1,15 @@
 {
 	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
 	"textures": {
 		"0": "block/rope",
 		"particle": "block/rope"
 	},
 	"elements": [
 		{
-			"from": [7.25, -0.75, -3.9],
-			"to": [8.75, 0.75, 19.9],
-			"rotation": {"angle": -45, "axis": "y", "origin": [8, 0, 8]},
+			"from": [7.3561, -0.75, -3.2076],
+			"to": [8.8561, 0.75, 19.4198],
+			"rotation": {"x": -2.9959, "y": -44.9215, "z": 4.2388, "origin": [8.1061, 0, 8.1061]},
 			"faces": {
 				"north": {"uv": [6, 8, 7, 9], "rotation": 270, "texture": "#0"},
 				"east": {"uv": [8, 0, 9, 16], "rotation": 270, "texture": "#0"},

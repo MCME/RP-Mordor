@@ -1089,7 +1089,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/very_black_cobblestone"
+                },
+                {
+                    "model": "block/very_black_cobblestone_2"
+                },
+                {
+                    "model": "block/very_black_cobblestone_3"
+                },
+                {
+                    "model": "block/very_black_cobblestone_4"
+                },
+                {
+                    "model": "block/very_black_cobblestone_5"
                 }
             ]
         },
@@ -1134,7 +1146,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/jade_cobblestone"
+                },
+                {
+                    "model": "block/jade_cobblestone_2"
+                },
+                {
+                    "model": "block/jade_cobblestone_3"
+                },
+                {
+                    "model": "block/jade_cobblestone_4"
+                },
+                {
+                    "model": "block/jade_cobblestone_5"
                 }
             ]
         },
@@ -1164,7 +1188,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/sage_cobblestone"
+                },
+                {
+                    "model": "block/sage_cobblestone_2"
+                },
+                {
+                    "model": "block/sage_cobblestone_3"
+                },
+                {
+                    "model": "block/sage_cobblestone_4"
+                },
+                {
+                    "model": "block/sage_cobblestone_5"
                 }
             ]
         },
@@ -1194,7 +1230,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/pale_green_cobblestone"
+                },
+                {
+                    "model": "block/pale_green_cobblestone_2"
+                },
+                {
+                    "model": "block/pale_green_cobblestone_3"
+                },
+                {
+                    "model": "block/pale_green_cobblestone_4"
+                },
+                {
+                    "model": "block/pale_green_cobblestone_5"
                 }
             ]
         },
@@ -1254,7 +1302,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/jade_smooth_block"
+                },
+                {
+                    "model": "block/jade_smooth_block_2"
+                },
+                {
+                    "model": "block/jade_smooth_block_3"
+                },
+                {
+                    "model": "block/jade_smooth_block_4"
+                },
+                {
+                    "model": "block/jade_smooth_block_5"
                 }
             ]
         },
@@ -1269,7 +1329,10 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/stone_horizontal_deco"
+                },
+                {
+                    "model": "block/stone_horizontal_deco_2"
                 }
             ]
         },
@@ -1284,7 +1347,10 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/sage_horizontal_deco"
+                },
+                {
+                    "model": "block/sage_horizontal_deco_2"
                 }
             ]
         },
@@ -1299,7 +1365,19 @@
             },
             "apply": [
                 {
-                    "model": "block/replace"
+                    "model": "block/sage_smooth_block"
+                },
+                {
+                    "model": "block/sage_smooth_block_2"
+                },
+                {
+                    "model": "block/sage_smooth_block_3"
+                },
+                {
+                    "model": "block/sage_smooth_block_4"
+                },
+                {
+                    "model": "block/sage_smooth_block_5"
                 }
             ]
         },

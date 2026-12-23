@@ -2,7 +2,7 @@
   "parent": "block/deco_ne",
   "textures": {
     "base": "block/crimson_stem",
-    "top": "block/brown_mushroom_block_nu_2",
-    "particle": "block/brown_mushroom_block_nu_2"
+    "top": "block/brown_mushroom_block_nu_2_smooth",
+    "particle": "block/brown_mushroom_block_nu_2_smooth"
   }
 }

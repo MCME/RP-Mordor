@@ -11,9 +11,11 @@
                 "model": "block/black_small_bricks_slab_3"
             }
         ],
-		 "type=double": {
-            "model": "minecraft:block/replace"
-        },
+		 "type=double": [
+		 	{ "model": "block/black_framing" },
+		 	{ "model": "block/black_framing_2" },
+		 	{ "model": "block/black_framing_3" }
+		 ],
         "type=top": [
             {
                 "model": "block/black_small_bricks_slab",

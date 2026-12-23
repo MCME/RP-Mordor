@@ -1,14 +1,19 @@
 {
     "variants": {
-        "type=bottom": {
-            "model": "minecraft:block/replace_slab"
-        },
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
-        "type=top": {
-            "model": "minecraft:block/replace_slab",
-            "x": 180
-        }
+        "type=bottom": [
+            {"model": "block/sage_cobblestone_slab"},
+            {"model": "block/sage_cobblestone_slab_2"},
+            {"model": "block/sage_cobblestone_slab_3"},
+            {"model": "block/sage_cobblestone_slab_4"},
+            {"model": "block/sage_cobblestone_slab_5"}
+        ],
+        "type=double": {"model": "minecraft:block/replace"},
+        "type=top": [
+            {"model": "block/sage_cobblestone_slab", "x": 180},
+            {"model": "block/sage_cobblestone_slab_2", "x": 180},
+            {"model": "block/sage_cobblestone_slab_3", "x": 180},
+            {"model": "block/sage_cobblestone_slab_4", "x": 180},
+            {"model": "block/sage_cobblestone_slab_5", "x": 180}
+        ]
     }
 }

@@ -1,8 +1,8 @@
 {
   "parent": "block/vertical_slab",
   "textures": {
-    "bottom": "block/wet_sponge",
-    "top": "block/wet_sponge",
+    "bottom": "block/sponge",
+    "top": "block/sponge",
     "side": "block/purpur_pillar"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent_2",
+  "textures": {
+    "1": "block/dark_brick_rim_top",
+    "2": "block/brown_mushroom_block_neswd_2_smooth"
+  }
+}

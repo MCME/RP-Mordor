@@ -1,0 +1,8 @@
+{
+  "parent": "block/vertical_slab",
+  "textures": {
+    "bottom": "block/sage_architrave_smooth",
+    "top": "block/sage_architrave_smooth",
+    "side": "block/sage_pillar"
+  }
+}

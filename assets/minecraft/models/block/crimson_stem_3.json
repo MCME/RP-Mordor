@@ -1,7 +1,7 @@
 {
     "parent": "block/cube_column",
     "textures": {
-        "end": "block/brown_mushroom_block_nu_4",
+        "end": "block/brown_mushroom_block_nu_3_smooth",
         "side": "block/crimson_stem_3"
     }
 }

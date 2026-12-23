@@ -3175,7 +3175,7 @@
                 "threshold": 518,
                 "model": {
                     "type": "model",
-                    "model": "block/invisible"
+                    "model": "item/invisible_bottom_slab"
                 }
             },
             {
@@ -4292,6 +4292,13 @@
                 }
             },
             {
+                "threshold": 968,
+                "model": {
+                    "type": "model",
+                    "model": "block/loam_gravel_heavy_mix"
+                }
+            },
+            {
                 "threshold": 969,
                 "model": {
                     "type": "model",
@@ -5198,14 +5205,14 @@
                 "threshold": 1178,
                 "model": {
                     "type": "model",
-                    "model": "block/scaffolding_stone_window"
+                    "model": "block/scaffolding_stone_window_down"
                 }
             },
             {
                 "threshold": 1179,
                 "model": {
                     "type": "model",
-                    "model": "block/scaffolding_stone_window_down"
+                    "model": "block/scaffolding_stone_window"
                 }
             },
             {
@@ -5570,6 +5577,440 @@
                 "model": {
                     "type": "model",
                     "model": "block/green_architrave_half_down"
+                }
+            },
+            {
+                "threshold": 1232,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_netherite_block"
+                }
+            },
+            {
+                "threshold": 1234,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_cracked_nether_bricks"
+                }
+            },
+            {
+                "threshold": 1235,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_deepslate"
+                }
+            },
+            {
+                "threshold": 1236,
+                "model": {
+                    "type": "model",
+                    "model": "block/brown_mushroom_block_ewud"
+                }
+            },
+            {
+                "threshold": 1237,
+                "model": {
+                    "type": "model",
+                    "model": "block/brown_mushroom_block_nes"
+                }
+            },
+            {
+                "threshold": 1238,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_quartz_pillar"
+                }
+            },
+            {
+                "threshold": 1239,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_dark_gray_pillar_2"
+                }
+            },
+            {
+                "threshold": 1240,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_horizontal_deco"
+                }
+            },
+            {
+                "threshold": 1241,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_horizontal_deco"
+                }
+            },
+            {
+                "threshold": 1242,
+                "model": {
+                    "type": "model",
+                    "model": "block/stone_horizontal_deco"
+                }
+            },
+            {
+                "threshold": 1243,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_architrave"
+                }
+            },
+            {
+                "threshold": 1244,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_architrave_half"
+                }
+            },
+            {
+                "threshold": 1245,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_sage_pillar"
+                }
+            },
+            {
+                "threshold": 1246,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_architrave_down"
+                }
+            },
+            {
+                "threshold": 1247,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_architrave_half_down"
+                }
+            },
+            {
+                "threshold": 1248,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_architrave"
+                }
+            },
+            {
+                "threshold": 1249,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_architrave_half"
+                }
+            },
+            {
+                "threshold": 1250,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_jade_pillar"
+                }
+            },
+            {
+                "threshold": 1251,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_architrave_down"
+                }
+            },
+            {
+                "threshold": 1252,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_architrave_half_down"
+                }
+            },
+            {
+                "threshold": 1253,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_stone_rim"
+                }
+            },
+            {
+                "threshold": 1254,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_brick_rim"
+                }
+            },
+            {
+                "threshold": 1255,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_green_rim"
+                }
+            },
+            {
+                "threshold": 1256,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_rim"
+                }
+            },
+            {
+                "threshold": 1257,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_rim"
+                }
+            },
+            {
+                "threshold": 1258,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_smooth_block"
+                }
+            },
+            {
+                "threshold": 1259,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_smooth_block"
+                }
+            },
+            {
+                "threshold": 1260,
+                "model": {
+                    "type": "model",
+                    "model": "block/very_black_cobblestone"
+                }
+            },
+            {
+                "threshold": 1261,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_very_black_cobblestone"
+                }
+            },
+            {
+                "threshold": 1262,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_very_black_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 1263,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_cobblestone"
+                }
+            },
+            {
+                "threshold": 1264,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_jade_cobblestone"
+                }
+            },
+            {
+                "threshold": 1265,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_jade_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 1266,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_cobblestone"
+                }
+            },
+            {
+                "threshold": 1267,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_sage_cobblestone"
+                }
+            },
+            {
+                "threshold": 1268,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_sage_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 1269,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_green_cobblestone"
+                }
+            },
+            {
+                "threshold": 1270,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_pale_green_cobblestone"
+                }
+            },
+            {
+                "threshold": 1271,
+                "model": {
+                    "type": "model",
+                    "model": "block/trapdoor_pale_green_cobblestone_bottom"
+                }
+            },
+            {
+                "threshold": 1272,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_green_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1273,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1274,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1275,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1276,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1277,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_brick_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1278,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_architrave_quarter"
+                }
+            },
+            {
+                "threshold": 1279,
+                "model": {
+                    "type": "model",
+                    "model": "block/very_black_framing"
+                }
+            },
+            {
+                "threshold": 1280,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_framing"
+                }
+            },
+            {
+                "threshold": 1281,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_brick_framing"
+                }
+            },
+            {
+                "threshold": 1282,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_framing"
+                }
+            },
+            {
+                "threshold": 1283,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_framing"
+                }
+            },
+            {
+                "threshold": 1284,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_framing"
+                }
+            },
+            {
+                "threshold": 1285,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_framing"
+                }
+            },
+            {
+                "threshold": 1286,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_green_framing"
+                }
+            },
+            {
+                "threshold": 1287,
+                "model": {
+                    "type": "model",
+                    "model": "block/very_black_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1288,
+                "model": {
+                    "type": "model",
+                    "model": "block/black_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1289,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_brick_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1290,
+                "model": {
+                    "type": "model",
+                    "model": "block/dark_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1291,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1292,
+                "model": {
+                    "type": "model",
+                    "model": "block/jade_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1293,
+                "model": {
+                    "type": "model",
+                    "model": "block/sage_framing_vertical_quarter"
+                }
+            },
+            {
+                "threshold": 1294,
+                "model": {
+                    "type": "model",
+                    "model": "block/pale_green_framing_vertical_quarter"
                 }
             }
         ]

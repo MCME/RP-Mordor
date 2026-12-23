@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/slab",
+	"textures": {
+		"bottom": "minecraft:block/invisible_slab_outline_top",
+		"top": "minecraft:block/invisible_slab_outline_top",
+		"side": "minecraft:block/invisible_slab_outline_side",
+		"particle": "minecraft:block/invisible_slab_outline_top"
+	}
+}

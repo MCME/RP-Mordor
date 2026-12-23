@@ -14,9 +14,11 @@
                 "model": "block/bamboo_mosaic_slab_4"
             }
         ],
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
+        "type=double": [
+            { "model": "block/pale_green_framing" },
+            { "model": "block/pale_green_framing_2" },
+            { "model": "block/pale_green_framing_3" }
+        ],
         "type=top": [
             {
                 "model": "block/bamboo_mosaic_slab", "x":180

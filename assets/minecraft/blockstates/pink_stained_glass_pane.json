@@ -1,49 +1,64 @@
 {
     "multipart": [
         {
-            "when": {
-                "north": true
-            },
-            "apply": {
-                "model": "block/glass_pane_half_right_pink"
-            }
+            "when": {"north": false, "east": true, "south": true, "west": false},
+            "apply": {"model": "block/dark_brick_architrave_quarter"}
+        },
+        {
+            "when": {"north": false, "east": false, "south": true, "west": true},
+            "apply": {"model": "block/dark_brick_architrave_quarter_west"}
+        },
+        {
+            "when": {"north": true, "east": false, "south": false, "west": true},
+            "apply": {"model": "block/dark_brick_architrave_quarter_north"}
+        },
+        {
+            "when": {"north": true, "east": true, "south": false, "west": false},
+            "apply": {"model": "block/dark_brick_architrave_quarter_east"}
         },
         {
             "when": {
-                "east": true
+                "OR": [
+                    {"north": true, "south": true},
+                    {"north": true, "east": true, "west": true},
+                    {"north": true, "east": false, "west": false}
+                ]
             },
-            "apply": {
-                "model": "block/glass_pane_half_right_pink",
-                "y": 90
-            }
+            "apply": {"model": "block/glass_pane_half_right_pink"}
         },
         {
             "when": {
-                "south": true
+                "OR": [
+                    {"east": true, "west": true},
+                    {"east": true, "north": true, "south": true},
+                    {"east": true, "north": false, "south": false}
+                ]
             },
-            "apply": {
-                "model": "block/glass_pane_half_left_pink"
-            }
+            "apply": {"model": "block/glass_pane_half_right_pink", "y": 90}
         },
         {
             "when": {
-                "west": true
+                "OR": [
+                    {"south": true, "north": true},
+                    {"south": true, "east": true, "west": true},
+                    {"south": true, "east": false, "west": false}
+                ]
             },
-            "apply": {
-                "model": "block/glass_pane_half_left_pink",
-                "y": 90
-            }
+            "apply": {"model": "block/glass_pane_half_left_pink"}
         },
         {
             "when": {
-                "north": false,
-                "east": false,
-                "south": false,
-                "west": false
+                "OR": [
+                    {"west": true, "east": true},
+                    {"west": true, "north": true, "south": true},
+                    {"west": true, "north": false, "south": false}
+                ]
             },
-            "apply": {
-                "model": "block/unused_cross_0"
-            }
+            "apply": {"model": "block/glass_pane_half_left_pink", "y": 90}
+        },
+        {
+            "when": {"north": false, "east": false, "south": false, "west": false},
+            "apply": {"model": "block/unused_cross_0"}
         }
     ]
 }

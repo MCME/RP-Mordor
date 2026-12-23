@@ -1,0 +1,8 @@
+{
+    "parent": "block/pillar_top_half_blackest_quarter_north",
+    "textures": {
+        "3": "block/sage_architrave_smooth_2_tile",
+        "4": "block/sage_horizontal_deco_2",
+        "particle": "#3"
+    }
+}

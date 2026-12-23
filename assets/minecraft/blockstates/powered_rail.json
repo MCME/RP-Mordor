@@ -22,10 +22,10 @@
             "model": "block/powered_rail_raised", "y":180
         },
         "powered=true,shape=ascending_south": {
-            "model": "mcme:block/rope_2wide_diag"
+            "model": "block/rope_2wide_diag"
         },
         "powered=true,shape=ascending_north": {
-            "model": "mcme:block/rope_2wide_diag",
+            "model": "block/rope_2wide_diag",
             "y": 90
         },
         "powered=true,shape=north_south": {
@@ -40,7 +40,7 @@
         },
         "powered=true,shape=ascending_west": [
             {
-                "model": "mcme:block/rope_2wide_diag", "y":270
+                "model": "block/rope_2wide_diag", "y":270
             }
         ]
     }

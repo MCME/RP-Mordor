@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+		"end": "block/brown_mushroom_block_nsud_3",
+        "side": "block/jade_horizontal_deco_2"
+    }
+}

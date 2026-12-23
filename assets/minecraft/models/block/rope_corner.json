@@ -1,13 +1,14 @@
 {
 	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
 	"textures": {
 		"0": "block/rope",
 		"particle": "block/rope"
 	},
 	"elements": [
 		{
-			"from": [15.25, 0, -0.75],
-			"to": [16.75, 16, 0.75],
+			"from": [15.34, 0, -0.64],
+			"to": [16.84, 16, 0.86],
 			"faces": {
 				"north": {"uv": [6, 0, 7, 16], "texture": "#0"},
 				"east": {"uv": [8, 0, 9, 16], "texture": "#0"},

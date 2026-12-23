@@ -6,9 +6,11 @@
             {"model": "minecraft:block/light_gravel_slab_3"},
             {"model": "minecraft:block/light_gravel_slab_4"}
         ],
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
+        "type=double": [
+            { "model": "block/light_framing" },
+            { "model": "block/light_framing_2" },
+            { "model": "block/light_framing_3" }
+        ],
         "type=top": [
             {"model": "minecraft:block/light_gravel_slab", "x": 180},
             {"model": "minecraft:block/light_gravel_slab_2", "x": 180},

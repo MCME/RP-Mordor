@@ -231,7 +231,8 @@
             },
             "apply": {
                 "model": "block/nether_bricks_quarter_top",
-                "y": 180
+                "y": 180,
+                "uvlock": true
             }
         },
         {
@@ -244,7 +245,8 @@
             },
             "apply": {
                 "model": "block/nether_bricks_quarter_top",
-                "y": 270
+                "y": 270,
+                "uvlock": true
             }
         },
         {
@@ -269,7 +271,8 @@
             },
             "apply": {
                 "model": "block/nether_bricks_quarter_top",
-                "y": 90
+                "y": 90,
+                "uvlock": true
             }
         },
         {
@@ -282,7 +285,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_bottom",
-                "y": 270
+                "y": 270,
+                "uvlock": true
             }
         },
         {
@@ -307,7 +311,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_bottom",
-                "y": 90
+                "y": 90,
+                "uvlock": true
             }
         },
         {
@@ -320,7 +325,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_bottom",
-                "y": 180
+                "y": 180,
+                "uvlock": true
             }
         },
         {
@@ -434,7 +440,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_top",
-                "y": 90
+                "y": 90,
+                "uvlock": true
             }
         },
         {
@@ -447,7 +454,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_top",
-                "y": 180
+                "y": 180,
+                "uvlock": true
             }
         },
         {
@@ -460,7 +468,8 @@
             },
             "apply": {
                 "model": "block/smooth_sandstone_quarter_top",
-                "y": 270
+                "y": 270,
+                "uvlock": true
             }
         },
         {

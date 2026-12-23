@@ -1,0 +1,23 @@
+{
+	"ambientocclusion": false,
+	"texture_size": [32, 16],
+	"textures": {
+		"0": "mcme:block/rope_2tall",
+		"particle": "mcme:block/rope_2tall"
+	},
+	"elements": [
+		{
+			"from": [-9.8632, 7.4422, 7.2954],
+			"to": [25.9139, 8.9422, 8.7954],
+			"rotation": {"x": 90.0, "y": 63.4349, "z": 90.0, "origin": [5.7815, -0.8495, -2.2031]},
+			"faces": {
+				"north": {"uv": [16, 3, 0, 4], "texture": "#0"},
+				"east": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"south": {"uv": [0, 4, 16, 5], "texture": "#0"},
+				"west": {"uv": [0, 3, 1, 5], "texture": "#0"},
+				"up": {"uv": [0, 5, 16, 6], "texture": "#0"},
+				"down": {"uv": [0, 1, 16, 2], "texture": "#0"}
+			}
+		}
+	]
+}

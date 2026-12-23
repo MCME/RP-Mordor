@@ -20,9 +20,23 @@
                 "model": "minecraft:block/shale_slab_6"
             }
         ],
-        "type=double": {
-            "model": "minecraft:block/replace"
-        },
+        "type=double": [
+            {
+                "model": "minecraft:block/loam_gravel_heavy_mix"
+            },
+            {
+                "model": "minecraft:block/loam_gravel_heavy_mix_2"
+            },
+            {
+                "model": "minecraft:block/loam_gravel_heavy_mix_3"
+            },
+            {
+                "model": "minecraft:block/loam_gravel_heavy_mix_4"
+            },
+            {
+                "model": "minecraft:block/loam_gravel_heavy_mix_5"
+            }
+        ],
         "type=top": [
             {
                 "model": "minecraft:block/shale_slab",

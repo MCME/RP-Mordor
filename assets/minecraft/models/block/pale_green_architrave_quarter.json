@@ -1,0 +1,8 @@
+{
+    "parent": "block/pillar_top_half_blackest_quarter",
+    "textures": {
+        "3": "block/brown_mushroom_block_nsu_2_smooth_tile",
+        "4": "block/brown_mushroom_block_ns_2",
+        "particle": "#3"
+    }
+}

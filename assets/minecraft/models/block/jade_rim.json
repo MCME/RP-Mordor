@@ -1,0 +1,7 @@
+{
+  "parent": "block/rim_parent",
+  "textures": {
+    "1": "block/jade_rim_top",
+    "2": "block/jade_architrave_smooth"
+  }
+}
