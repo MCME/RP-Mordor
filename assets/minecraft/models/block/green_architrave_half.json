@@ -596,6 +596,7 @@
             "from": [-3.38, 16.02, 4.62],
             "to": [0, 16.05, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "west": {"uv": [6.31, 0.5, 8.0, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -621,6 +622,7 @@
             "from": [-3.38, 16.02, 4.62],
             "to": [0, 16.05, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [4.0, 0.5, 2.31, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -647,6 +649,7 @@
             "from": [-3.38, 16.02, 8],
             "to": [0, 16.05, 16],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "west": {"uv": [8.0, 0.5, 12.0, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -673,6 +676,7 @@
             "from": [-3.38, 16.02, 16],
             "to": [0, 16.05, 16.14],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "west": {"uv": [12.0, 0.5, 12.07, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -690,6 +694,7 @@
             "from": [-3.38, 16.02, 16],
             "to": [0, 16.05, 16.14],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [2.31, 0.5, 4.0, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -716,6 +721,7 @@
             "from": [0, 16.02, 4.62],
             "to": [8.13, 16.05, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [8.065, 0.5, 4.0, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -742,6 +748,7 @@
             "from": [0, 16.02, 16],
             "to": [8.13, 16.05, 16.14],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [4.0, 0.5, 8.065, 0.515], "texture": "#3", "cullface": "up"}
             }
@@ -759,6 +766,7 @@
             "from": [7.9, 16.02, 4.65],
             "to": [16, 16.04, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [12.0, 0.5, 7.95, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -785,6 +793,7 @@
             "from": [7.9, 16.02, 16],
             "to": [16, 16.04, 16.11],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [7.95, 0.5, 12.0, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -810,6 +819,7 @@
             "from": [16, 16.02, 4.65],
             "to": [19.35, 16.04, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [8.0, 0.5, 6.325, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -835,6 +845,7 @@
             "from": [16, 16.02, 4.65],
             "to": [19.35, 16.04, 8],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [13.675, 0.5, 12.0, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -861,6 +872,7 @@
             "from": [16, 16.02, 8],
             "to": [19.35, 16.04, 16],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [12.0, 0.5, 8.0, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -887,6 +899,7 @@
             "from": [16, 16.02, 16],
             "to": [19.35, 16.04, 16.11],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [12.055, 0.5, 12.0, 0.51], "texture": "#3", "cullface": "up"}
             }
@@ -904,6 +917,7 @@
             "from": [16, 16.02, 16],
             "to": [19.35, 16.04, 16.11],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [12.0, 0.5, 13.675, 0.51], "texture": "#3", "cullface": "up"}
             }

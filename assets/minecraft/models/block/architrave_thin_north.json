@@ -590,6 +590,7 @@
             "from": [7.93, 16.02, -0.08],
             "to": [16, 16.03, 0],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [12.0, 0.5, 7.965, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -607,6 +608,7 @@
             "from": [7.93, 16.02, 3],
             "to": [16, 16.03, 6.32],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [7.965, 0.5, 12.0, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -633,6 +635,7 @@
             "from": [16, 16.02, -0.08],
             "to": [19.32, 16.03, 0],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [4.0, 0.5, 3.96, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -650,6 +653,7 @@
             "from": [16, 16.02, -0.08],
             "to": [19.32, 16.03, 0],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "north": {"uv": [13.66, 0.5, 12.0, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -676,6 +680,7 @@
             "from": [16, 16.02, 0],
             "to": [19.32, 16.03, 3],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [5.5, 0.5, 4.0, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -710,6 +715,7 @@
             "from": [16, 16.02, 3],
             "to": [19.32, 16.03, 6.32],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "east": {"uv": [7.16, 0.5, 5.5, 0.505], "texture": "#3", "cullface": "up"}
             }
@@ -735,6 +741,7 @@
             "from": [16, 16.02, 3],
             "to": [19.32, 16.03, 6.32],
             "shade": false,
+            "shade_direction_override": "up",
             "faces": {
                 "south": {"uv": [12.0, 0.5, 13.66, 0.505], "texture": "#3", "cullface": "up"}
             }
