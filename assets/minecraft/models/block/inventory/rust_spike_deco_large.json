@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/spike_deco_large_parent",
+  "textures": {
+    "0": "block/lapis_block",
+    "particle": "block/lapis_block"
+  }
+}

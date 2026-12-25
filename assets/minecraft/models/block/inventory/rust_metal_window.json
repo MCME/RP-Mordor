@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/metal_window_parent",
+  "textures": {
+    "0": "block/lapis_block_2",
+    "particle": "block/lapis_block_2"
+  }
+}

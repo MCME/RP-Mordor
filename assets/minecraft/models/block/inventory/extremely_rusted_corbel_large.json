@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/corbel_large_parent",
+  "textures": {
+    "0": "block/waxed_oxidized_cut_copper_composite",
+    "particle": "block/waxed_oxidized_cut_copper_composite"
+  }
+}

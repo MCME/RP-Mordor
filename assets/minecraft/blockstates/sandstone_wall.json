@@ -724,6 +724,14 @@
 			{ "model": "block/bamboo_planks_side_stairs_2", "y": 270 },
 			{ "model": "block/bamboo_planks_side_stairs_3", "y": 270 },
 			{ "model": "block/bamboo_planks_side_stairs_4", "y": 270 }
-		]
+		],
+        "east=tall,north=low,south=tall,west=tall,up=true": [{ "model": "block/waxed_weathered_cut_copper_wedge" }, { "model": "block/waxed_weathered_cut_copper_wedge_2" }, { "model": "block/waxed_weathered_cut_copper_wedge_3" }, { "model": "block/waxed_weathered_cut_copper_wedge_4" }],
+        "east=tall,north=low,south=tall,west=tall,up=false": [{ "model": "block/waxed_weathered_cut_copper_wedge", "x": 180, "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "x": 180, "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "x": 180, "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "x": 180, "y": 180 }],
+        "east=low,north=tall,south=tall,west=tall,up=true": [{ "model": "block/waxed_weathered_cut_copper_wedge", "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "y": 90 }],
+        "east=low,north=tall,south=tall,west=tall,up=false": [{ "model": "block/waxed_weathered_cut_copper_wedge", "x": 180, "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "x": 180, "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "x": 180, "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "x": 180, "y": 270 }],
+        "east=tall,north=tall,south=low,west=tall,up=true": [{ "model": "block/waxed_weathered_cut_copper_wedge", "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "y": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "y": 180 }],
+        "east=tall,north=tall,south=low,west=tall,up=false": [{ "model": "block/waxed_weathered_cut_copper_wedge", "x": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "x": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "x": 180 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "x": 180 }],
+        "east=tall,north=tall,south=tall,west=low,up=true": [{ "model": "block/waxed_weathered_cut_copper_wedge", "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "y": 270 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "y": 270 }],
+        "east=tall,north=tall,south=tall,west=low,up=false": [{ "model": "block/waxed_weathered_cut_copper_wedge", "x": 180, "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_2", "x": 180, "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_3", "x": 180, "y": 90 }, { "model": "block/waxed_weathered_cut_copper_wedge_4", "x": 180, "y": 90 }]
     }
 }

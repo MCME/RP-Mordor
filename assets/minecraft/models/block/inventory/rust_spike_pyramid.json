@@ -1,0 +1,8 @@
+{
+  "parent": "block/inventory/spike_pyramid_parent",
+  "textures": {
+    "0": "block/lapis_block",
+    "1": "block/rust_spike_middle",
+    "particle": "block/lapis_block"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/inventory/spike_downwards_large_parent",
+  "textures": {
+    "1": "block/extremely_rusted_spike_middle",
+    "4": "block/extremely_rusted_spike_side_xl",
+    "particle": "block/extremely_rusted_spike_side_xl"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/metal_arrow_slit_parent",
+  "textures": {
+    "0": "block/lapis_block",
+    "particle": "block/lapis_block"
+  }
+}

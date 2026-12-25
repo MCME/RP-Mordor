@@ -1,0 +1,8 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "mcme:block/very_rusted_metal_extra_large_composite",
+  "flip_v": true,
+  "mtl_override": "mcme:models/block/very_rusted_corbel_large_extension.mtl",
+  "model": "mcme:models/block/corbel_large_extension_parent.obj",
+  "ambientocclusion": true
+}

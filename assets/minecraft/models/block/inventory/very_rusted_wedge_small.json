@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/wedge_small_parent",
+  "textures": {
+    "0": "block/waxed_cut_copper",
+    "particle": "block/waxed_cut_copper"
+  }
+}

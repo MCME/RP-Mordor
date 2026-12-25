@@ -1,0 +1,8 @@
+{
+  "parent": "block/inventory/spike_pyramid_parent",
+  "textures": {
+    "0": "block/waxed_cut_copper",
+    "1": "block/very_rusted_spike_middle",
+    "particle": "block/waxed_cut_copper"
+  }
+}

@@ -1,16 +1,8 @@
 {
     "variants": {
-        "distance=1,persistent=false": {
-            "model": "block/replace_cutout"
-        },
-        "distance=2,persistent=false": {
-            "model": "block/replace_cutout",
-            "y": 180
-        },
-        "distance=3,persistent=false": {
-            "model": "block/replace_cutout",
-            "y": 270
-        },
+        "distance=1,persistent=false": { "model": "mcme:block/extremely_rusted_metal_arch_2", "y": 90 },
+        "distance=2,persistent=false": { "model": "mcme:block/extremely_rusted_metal_arch_2", "x": 180 },
+        "distance=3,persistent=false": { "model": "mcme:block/extremely_rusted_metal_arch_2", "x": 180, "y": 90 },
         "distance=4,persistent=false": {
             "model": "block/replace_cutout"
         },
@@ -20,10 +12,7 @@
         "distance=6,persistent=false": {
             "model": "block/replace_cutout"
         },
-        "distance=7,persistent=false": {
-            "model": "block/replace_cutout",
-            "y": 90
-        },
+        "distance=7,persistent=false": { "model": "mcme:block/extremely_rusted_metal_arch_2" },
         "distance=1,persistent=true": {
             "model": "block/spruce_leaves"
         },

@@ -6012,6 +6012,587 @@
                     "type": "model",
                     "model": "block/pale_green_framing_vertical_quarter"
                 }
+            },
+            {
+                "threshold": 1295,
+                "model": {
+                    "type": "model",
+                    "model": "block/very_rusted_crenelation"
+                }
+            },
+            {
+                "threshold": 1296,
+                "model": {
+                    "type": "model",
+                    "model": "block/very_rusted_crenelation_half"
+                }
+            },
+            {
+                "threshold": 1297,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_crenelation_spike"
+                }
+            },
+            {
+                "threshold": 1298,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_corbel_small"
+                }
+            },
+            {
+                "threshold": 1299,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_wedge_small"
+                }
+            },
+            {
+                "threshold": 1300,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_wedge_large"
+                }
+            },
+            {
+                "threshold": 1301,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_wedge_spike_large"
+                }
+            },
+            {
+                "threshold": 1302,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_corbel_large"
+                }
+            },
+            {
+                "threshold": 1303,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_upwards_small"
+                }
+            },
+            {
+                "threshold": 1304,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_upwards_xl"
+                }
+            },
+            {
+                "threshold": 1305,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_downwards_xl"
+                }
+            },
+            {
+                "threshold": 1306,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_upwards_large"
+                }
+            },
+            {
+                "threshold": 1307,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_downwards_large"
+                }
+            },
+            {
+                "threshold": 1308,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_deco_small"
+                }
+            },
+            {
+                "threshold": 1309,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_deco_large"
+                }
+            },
+            {
+                "threshold": 1310,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_wall_small"
+                }
+            },
+            {
+                "threshold": 1311,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_wall_large"
+                }
+            },
+            {
+                "threshold": 1312,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_wall_xl"
+                }
+            },
+            {
+                "threshold": 1313,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_diag_small"
+                }
+            },
+            {
+                "threshold": 1314,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_pyramid"
+                }
+            },
+            {
+                "threshold": 1315,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_spike_prism"
+                }
+            },
+            {
+                "threshold": 1316,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_metal_window"
+                }
+            },
+            {
+                "threshold": 1317,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_metal_window_down"
+                }
+            },
+            {
+                "threshold": 1318,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_metal_arrow_slit"
+                }
+            },
+            {
+                "threshold": 1319,
+                "model": {
+                    "type": "model",
+                    "model": "block/extremely_rusted_crenelation"
+                }
+            },
+            {
+                "threshold": 1320,
+                "model": {
+                    "type": "model",
+                    "model": "block/extremely_rusted_crenelation_half"
+                }
+            },
+            {
+                "threshold": 1321,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_crenelation_spike"
+                }
+            },
+            {
+                "threshold": 1322,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_corbel_small"
+                }
+            },
+            {
+                "threshold": 1323,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_wedge_small"
+                }
+            },
+            {
+                "threshold": 1324,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_wedge_large"
+                }
+            },
+            {
+                "threshold": 1325,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_wedge_spike_large"
+                }
+            },
+            {
+                "threshold": 1326,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_corbel_large"
+                }
+            },
+            {
+                "threshold": 1327,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_upwards_small"
+                }
+            },
+            {
+                "threshold": 1328,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_upwards_xl"
+                }
+            },
+            {
+                "threshold": 1329,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_downwards_xl"
+                }
+            },
+            {
+                "threshold": 1330,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_upwards_large"
+                }
+            },
+            {
+                "threshold": 1331,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_downwards_large"
+                }
+            },
+            {
+                "threshold": 1332,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_deco_small"
+                }
+            },
+            {
+                "threshold": 1333,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_deco_large"
+                }
+            },
+            {
+                "threshold": 1334,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_wall_small"
+                }
+            },
+            {
+                "threshold": 1335,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_wall_large"
+                }
+            },
+            {
+                "threshold": 1336,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_wall_xl"
+                }
+            },
+            {
+                "threshold": 1337,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_diag_small"
+                }
+            },
+            {
+                "threshold": 1338,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_pyramid"
+                }
+            },
+            {
+                "threshold": 1339,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_spike_prism"
+                }
+            },
+            {
+                "threshold": 1340,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_metal_window"
+                }
+            },
+            {
+                "threshold": 1341,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_metal_window_down"
+                }
+            },
+            {
+                "threshold": 1342,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_metal_arrow_slit"
+                }
+            },
+            {
+                "threshold": 1343,
+                "model": {
+                    "type": "model",
+                    "model": "block/rust_crenelation"
+                }
+            },
+            {
+                "threshold": 1344,
+                "model": {
+                    "type": "model",
+                    "model": "block/rust_crenelation_half"
+                }
+            },
+            {
+                "threshold": 1345,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_crenelation_spike"
+                }
+            },
+            {
+                "threshold": 1346,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_corbel_small"
+                }
+            },
+            {
+                "threshold": 1347,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_wedge_small"
+                }
+            },
+            {
+                "threshold": 1348,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_wedge_large"
+                }
+            },
+            {
+                "threshold": 1349,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_wedge_spike_large"
+                }
+            },
+            {
+                "threshold": 1350,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_corbel_large"
+                }
+            },
+            {
+                "threshold": 1351,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_upwards_small"
+                }
+            },
+            {
+                "threshold": 1352,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_upwards_xl"
+                }
+            },
+            {
+                "threshold": 1353,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_downwards_xl"
+                }
+            },
+            {
+                "threshold": 1354,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_upwards_large"
+                }
+            },
+            {
+                "threshold": 1355,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_downwards_large"
+                }
+            },
+            {
+                "threshold": 1356,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_deco_small"
+                }
+            },
+            {
+                "threshold": 1357,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_deco_large"
+                }
+            },
+            {
+                "threshold": 1358,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_wall_small"
+                }
+            },
+            {
+                "threshold": 1359,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_wall_large"
+                }
+            },
+            {
+                "threshold": 1360,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_wall_xl"
+                }
+            },
+            {
+                "threshold": 1361,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_diag_small"
+                }
+            },
+            {
+                "threshold": 1362,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_pyramid"
+                }
+            },
+            {
+                "threshold": 1363,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_spike_prism"
+                }
+            },
+            {
+                "threshold": 1364,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_metal_window"
+                }
+            },
+            {
+                "threshold": 1365,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_metal_window_down"
+                }
+            },
+            {
+                "threshold": 1366,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_metal_arrow_slit"
+                }
+            },
+            {
+                "threshold": 1367,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/very_rusted_blue_stained_glass_pane_ne"
+                }
+            },
+            {
+                "threshold": 1368,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/extremely_rusted_blue_stained_glass_pane_ne"
+                }
+            },
+            {
+                "threshold": 1369,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/rust_blue_stained_glass_pane_ne"
+                }
+            },
+            {
+                "threshold": 1370,
+                "model": {
+                    "type": "model",
+                    "model": "block/waxed_weathered_cut_copper_wedge"
+                }
+            },
+            {
+                "threshold": 1371,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/waxed_weathered_cut_copper_wedge_upper"
+                }
+            },
+            {
+                "threshold": 1372,
+                "model": {
+                    "type": "model",
+                    "model": "block/waxed_cut_copper_wedge"
+                }
+            },
+            {
+                "threshold": 1373,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/waxed_cut_copper_wedge_upper"
+                }
+            },
+            {
+                "threshold": 1374,
+                "model": {
+                    "type": "model",
+                    "model": "block/waxed_oxidized_cut_copper_wedge"
+                }
+            },
+            {
+                "threshold": 1375,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/waxed_oxidized_cut_copper_wedge_upper"
+                }
+            },
+            {
+                "threshold": 1376,
+                "model": {
+                    "type": "model",
+                    "model": "block/lapis_block_wedge"
+                }
+            },
+            {
+                "threshold": 1377,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/lapis_block_wedge_upper"
+                }
             }
         ]
     }

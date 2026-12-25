@@ -1,0 +1,6 @@
+{
+  "parent": "block/diagonal_wedge",
+  "textures": {
+    "side": "block/waxed_oxidized_cut_copper_3"
+  }
+}

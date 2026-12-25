@@ -60,7 +60,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused"
+                "model": "block/very_rusted_crenelation"
             }
         },
         {
@@ -72,7 +72,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation",
                 "y": 90
             }
         },
@@ -85,7 +85,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation",
                 "y": 180
             }
         },
@@ -98,7 +98,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation",
                 "y": 270
             }
         },
@@ -162,8 +162,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 270
+                "model": "mcme:block/very_rusted_decorational_spike_large"
             }
         },
         {
@@ -175,7 +174,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused"
+                "model": "mcme:block/very_rusted_decorational_spike_large",
+                "y": 90
             }
         },
         {
@@ -187,8 +187,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 90
+                "model": "mcme:block/very_rusted_decorational_spike_large",
+                "y": 180
             }
         },
         {
@@ -200,8 +200,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 180
+                "model": "mcme:block/very_rusted_decorational_spike_large",
+                "y": 270
             }
         },
         {
@@ -213,7 +213,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused"
+                "model": "mcme:block/very_rusted_upwards_spike_small",
+                "y": 90
             }
         },
         {
@@ -225,8 +226,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 90
+                "model": "mcme:block/very_rusted_upwards_spike_small",
+                "y": 180
             }
         },
         {
@@ -238,8 +239,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 180
+                "model": "mcme:block/very_rusted_upwards_spike_small",
+                "y": 270
             }
         },
         {
@@ -251,8 +252,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 270
+                "model": "mcme:block/very_rusted_upwards_spike_small"
             }
         },
         {
@@ -264,7 +264,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused"
+                "model": "block/very_rusted_crenelation_half"
             }
         },
         {
@@ -276,7 +276,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation_half",
                 "y": 90
             }
         },
@@ -289,7 +289,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation_half",
                 "y": 180
             }
         },
@@ -302,7 +302,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
+                "model": "block/very_rusted_crenelation_half",
                 "y": 270
             }
         },
@@ -315,8 +315,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 90
+                "model": "mcme:block/very_rusted_upwards_spike_large",
+                "y": 180
             }
         },
         {
@@ -328,8 +328,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 180
+                "model": "mcme:block/very_rusted_upwards_spike_large",
+                "y": 270
             }
         },
         {
@@ -341,8 +341,7 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused",
-                "y": 270
+                "model": "mcme:block/very_rusted_upwards_spike_large"
             }
         },
         {
@@ -354,7 +353,8 @@
                 "powered": "false"
             },
             "apply": {
-                "model": "block/door_unused"
+                "model": "mcme:block/very_rusted_upwards_spike_large",
+                "y": 90
             }
         },
         {

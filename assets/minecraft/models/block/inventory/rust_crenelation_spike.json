@@ -1,0 +1,8 @@
+{
+  "parent": "block/inventory/crenelation_spike_parent",
+  "textures": {
+    "3": "block/lapis_block",
+    "7": "block/rust_crenelation_spike",
+    "particle": "block/rust_blue_stained_glass_pane_ne_side"
+  }
+}
