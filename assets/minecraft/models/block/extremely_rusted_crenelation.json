@@ -1,0 +1,11 @@
+{
+  "parent": "block/crenelation_parent",
+  "textures": {
+    "1": "block/extremely_rusted_spike_middle",
+    "3": "block/waxed_oxidized_cut_copper_2",
+    "4": "block/extremely_rusted_spike_side_small",
+    "5": "block/waxed_oxidized_cut_copper",
+    "6": "block/waxed_oxidized_cut_copper_3",
+    "particle": "block/waxed_oxidized_cut_copper_3"
+  }
+}

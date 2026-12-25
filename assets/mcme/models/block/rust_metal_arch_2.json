@@ -1,0 +1,8 @@
+{
+  "parent": "special-model-loader:builtin/obj",
+  "particle": "mcme:block/rust_metal_large_composite",
+  "flip_v": true,
+  "mtl_override": "mcme:models/block/rust_metal_arch_2.mtl",
+  "model": "mcme:models/block/metal_arch_parent_2.obj",
+  "ambientocclusion": true
+}

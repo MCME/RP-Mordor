@@ -1,0 +1,9 @@
+{
+  "parent": "block/inventory/spike_wall_xl_parent",
+  "textures": {
+    "1": "block/extremely_rusted_spike_middle",
+    "3": "block/extremely_rusted_spike_side",
+    "4": "block/waxed_oxidized_cut_copper",
+    "particle": "block/extremely_rusted_blue_stained_glass_pane_ne_side"
+  }
+}

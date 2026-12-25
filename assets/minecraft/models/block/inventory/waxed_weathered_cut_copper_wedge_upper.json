@@ -1,0 +1,6 @@
+{
+  "parent": "item/diagonal_arch_inventory",
+  "textures": {
+    "side": "block/waxed_weathered_cut_copper"
+  }
+}

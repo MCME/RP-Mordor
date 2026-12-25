@@ -1,0 +1,11 @@
+{
+  "parent": "block/crenelation_parent",
+  "textures": {
+    "1": "block/rust_spike_middle",
+    "3": "block/lapis_block_2",
+    "4": "block/rust_spike_side_small",
+    "5": "block/lapis_block",
+    "6": "block/lapis_block_3",
+    "particle": "block/lapis_block_3"
+  }
+}

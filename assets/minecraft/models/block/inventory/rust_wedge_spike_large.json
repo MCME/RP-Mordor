@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/wedge_spike_large_parent",
+  "textures": {
+    "0": "block/lapis_block_composite",
+    "particle": "block/lapis_block_composite"
+  }
+}

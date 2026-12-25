@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/wedge_spike_large_parent",
+  "textures": {
+    "0": "block/waxed_cut_copper_composite",
+    "particle": "block/waxed_cut_copper_composite"
+  }
+}

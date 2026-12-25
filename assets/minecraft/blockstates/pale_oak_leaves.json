@@ -6,7 +6,15 @@
         "distance=2,persistent=false,waterlogged=false": {
 			"model": "block/green_stone_brick_window_bottom",
 			"y": 90
-		}
+		},
+        "distance=1,persistent=true,waterlogged=false": { "model": "mcme:block/rust_metal_arch" },
+        "distance=5,persistent=false,waterlogged=false": { "model": "mcme:block/rust_metal_arch_2", "x": 180 },
+        "distance=6,persistent=true,waterlogged=false": { "model": "mcme:block/rust_metal_arch", "x": 180 },
+        "distance=2,persistent=true,waterlogged=false": { "model": "mcme:block/rust_metal_arch", "y": 90 },
+        "distance=4,persistent=false,waterlogged=false": { "model": "mcme:block/rust_metal_arch_2", "y": 90 },
+        "distance=3,persistent=false,waterlogged=false": { "model": "mcme:block/rust_metal_arch_2", "x": 180, "y": 90 },
+        "distance=7,persistent=true,waterlogged=false": { "model": "mcme:block/rust_metal_arch", "x": 180, "y": 90 },
+        "distance=7,persistent=false,waterlogged=false": { "model": "mcme:block/rust_metal_arch_2" }
 		
     }
 }

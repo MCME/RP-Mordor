@@ -1,90 +1,166 @@
 {
-    "multipart": [
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall"
-            },
-            "when": {
-                "up": "true"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true
-            },
-            "when": {
-                "north": "low"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 90
-            },
-            "when": {
-                "east": "low"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 180
-            },
-            "when": {
-                "south": "low"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 270
-            },
-            "when": {
-                "west": "low"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true
-            },
-            "when": {
-                "north": "tall"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 90
-            },
-            "when": {
-                "east": "tall"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 180
-            },
-            "when": {
-                "south": "tall"
-            }
-        },
-        {
-            "apply": {
-                "model": "minecraft:block/replace_wall",
-                "uvlock": true,
-                "y": 270
-            },
-            "when": {
-                "west": "tall"
-            }
-        }
-    ]
+    "variants": {
+        "east=none,north=none,south=none,west=none,up=false": { "model": "block/replace_wall" },
+        "east=none,north=none,south=none,west=low,up=false": { "model": "mcme:block/rust_pointy_spike_large", "x": 180, "y": 270 },
+        "east=none,north=none,south=none,west=tall,up=false": { "model": "mcme:block/rust_decorational_spike_small", "y": 90 },
+        "east=none,north=none,south=low,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large", "x": 180, "y": 180 },
+        "east=none,north=none,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=none,north=none,south=low,west=tall,up=false": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "y": 180 },
+        "east=none,north=none,south=tall,west=none,up=false": { "model": "mcme:block/rust_decorational_spike_small" },
+        "east=none,north=none,south=tall,west=low,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "x": 180, "y": 180 },
+        "east=none,north=none,south=tall,west=tall,up=false": { "model": "mcme:block/rust_metal_diagonal_block", "y": 180 },
+        "east=none,north=low,south=none,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large", "x": 180 },
+        "east=none,north=low,south=none,west=low,up=false": { "model": "block/replace_wall" },
+        "east=none,north=low,south=none,west=tall,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "x": 180, "y": 270 },
+        "east=none,north=low,south=low,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_small", "x": 180, "y": 180 },
+        "east=none,north=low,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=none,north=low,south=low,west=tall,up=false": { "model": "mcme:block/rust_corbel_large" },
+        "east=none,north=low,south=tall,west=none,up=false": { "model": "mcme:block/rust_wall_spike_large" },
+        "east=none,north=low,south=tall,west=low,up=false": { "model": "mcme:block/rust_upwards_spike_large_diagonal", "y": 180 },
+        "east=none,north=low,south=tall,west=tall,up=false": { "model": "mcme:block/rust_corbel_large_extension" },
+        "east=none,north=tall,south=none,west=none,up=false": { "model": "mcme:block/rust_decorational_spike_small", "y": 180 },
+        "east=none,north=tall,south=none,west=low,up=false": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "y": 270 },
+        "east=none,north=tall,south=none,west=tall,up=false": { "model": "mcme:block/rust_metal_diagonal_block", "y": 270 },
+        "east=none,north=tall,south=low,west=none,up=false": { "model": "mcme:block/rust_wall_spike_large", "y": 180 },
+        "east=none,north=tall,south=low,west=low,up=false": { "model": "mcme:block/rust_horizontal_spike_thin_diagonal", "y": 180 },
+        "east=none,north=tall,south=low,west=tall,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "y": 180 },
+        "east=none,north=tall,south=tall,west=none,up=false": { "model": "block/replace_wall" },
+        "east=none,north=tall,south=tall,west=low,up=false": { "model": "block/replace_wall" },
+        "east=none,north=tall,south=tall,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=low,north=none,south=none,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large", "x": 180, "y": 90 },
+        "east=low,north=none,south=none,west=low,up=false": { "model": "mcme:block/rust_pointy_spike_small", "x": 180, "y": 270 },
+        "east=low,north=none,south=none,west=tall,up=false": { "model": "mcme:block/rust_wall_spike_large", "y": 90 },
+        "east=low,north=none,south=low,west=none,up=false": { "model": "block/replace_wall" },
+        "east=low,north=none,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=none,south=low,west=tall,up=false": { "model": "mcme:block/rust_horizontal_spike_thin_diagonal", "y": 90 },
+        "east=low,north=none,south=tall,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "y": 90 },
+        "east=low,north=none,south=tall,west=low,up=false": { "model": "mcme:block/rust_corbel_large", "y": 90 },
+        "east=low,north=none,south=tall,west=tall,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "y": 90 },
+        "east=low,north=low,south=none,west=none,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=none,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=none,west=tall,up=false": { "model": "mcme:block/rust_upwards_spike_large_diagonal", "y": 270 },
+        "east=low,north=low,south=low,west=none,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=low,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=tall,west=none,up=false": { "model": "mcme:block/rust_horizontal_spike_thin_diagonal" },
+        "east=low,north=low,south=tall,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=low,south=tall,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=none,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "x": 180 },
+        "east=low,north=tall,south=none,west=low,up=false": { "model": "mcme:block/rust_corbel_large", "y": 270 },
+        "east=low,north=tall,south=none,west=tall,up=false": { "model": "mcme:block/rust_corbel_large_extension", "y": 270 },
+        "east=low,north=tall,south=low,west=none,up=false": { "model": "mcme:block/rust_upwards_spike_large_diagonal" },
+        "east=low,north=tall,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=low,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=none,up=false": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=low,up=false": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=tall,up=false": [{ "model": "block/lapis_block_wedge", "x": 180, "y": 270 }, { "model": "block/lapis_block_wedge_2", "x": 180, "y": 270 }, { "model": "block/lapis_block_wedge_3", "x": 180, "y": 270 }, { "model": "block/lapis_block_wedge_4", "x": 180, "y": 270 }, { "model": "block/lapis_block_wedge_5", "x": 180, "y": 270 }],
+        "east=tall,north=none,south=none,west=none,up=false": { "model": "mcme:block/rust_decorational_spike_small", "y": 270 },
+        "east=tall,north=none,south=none,west=low,up=false": { "model": "mcme:block/rust_wall_spike_large", "y": 270 },
+        "east=tall,north=none,south=none,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=none,south=low,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "x": 180, "y": 90 },
+        "east=tall,north=none,south=low,west=low,up=false": { "model": "mcme:block/rust_upwards_spike_large_diagonal", "y": 90 },
+        "east=tall,north=none,south=low,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=none,south=tall,west=none,up=false": { "model": "mcme:block/rust_metal_diagonal_block", "y": 90 },
+        "east=tall,north=none,south=tall,west=low,up=false": { "model": "mcme:block/rust_corbel_large_extension", "y": 90 },
+        "east=tall,north=none,south=tall,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=none,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_small_diagonal" },
+        "east=tall,north=low,south=none,west=low,up=false": { "model": "mcme:block/rust_horizontal_spike_thin_diagonal", "y": 270 },
+        "east=tall,north=low,south=none,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=low,west=none,up=false": { "model": "mcme:block/rust_corbel_large", "y": 180 },
+        "east=tall,north=low,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=low,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=tall,west=none,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal" },
+        "east=tall,north=low,south=tall,west=low,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=tall,west=tall,up=false": [{ "model": "block/lapis_block_wedge", "x": 180, "y": 180 }, { "model": "block/lapis_block_wedge_2", "x": 180, "y": 180 }, { "model": "block/lapis_block_wedge_3", "x": 180, "y": 180 }, { "model": "block/lapis_block_wedge_4", "x": 180, "y": 180 }, { "model": "block/lapis_block_wedge_5", "x": 180, "y": 180 }],
+        "east=tall,north=tall,south=none,west=none,up=false": { "model": "mcme:block/rust_metal_diagonal_block" },
+        "east=tall,north=tall,south=none,west=low,up=false": { "model": "mcme:block/rust_pointy_spike_large_diagonal", "y": 270 },
+        "east=tall,north=tall,south=none,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=low,west=none,up=false": { "model": "mcme:block/rust_corbel_large_extension", "y": 180 },
+        "east=tall,north=tall,south=low,west=low,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=low,west=tall,up=false": [{ "model": "block/lapis_block_wedge", "x": 180 }, { "model": "block/lapis_block_wedge_2", "x": 180 }, { "model": "block/lapis_block_wedge_3", "x": 180 }, { "model": "block/lapis_block_wedge_4", "x": 180 }, { "model": "block/lapis_block_wedge_5", "x": 180 }],
+        "east=tall,north=tall,south=tall,west=none,up=false": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=tall,west=low,up=false": [{ "model": "block/lapis_block_wedge", "x": 180, "y": 90 }, { "model": "block/lapis_block_wedge_2", "x": 180, "y": 90 }, { "model": "block/lapis_block_wedge_3", "x": 180, "y": 90 }, { "model": "block/lapis_block_wedge_4", "x": 180, "y": 90 }, { "model": "block/lapis_block_wedge_5", "x": 180, "y": 90 }],
+        "east=tall,north=tall,south=tall,west=tall,up=false": { "model": "block/replace_wall" },
+        "east=none,north=none,south=none,west=none,up=true": { "model": "block/replace_wall" },
+        "east=none,north=none,south=none,west=low,up=true": { "model": "mcme:block/rust_pointy_spike_large", "y": 90 },
+        "east=none,north=none,south=none,west=tall,up=true": { "model": "mcme:block/rust_spike_corbel", "y": 90 },
+        "east=none,north=none,south=low,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_large" },
+        "east=none,north=none,south=low,west=low,up=true": { "model": "mcme:block/rust_horizontal_spike_thin" },
+        "east=none,north=none,south=low,west=tall,up=true": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "x": 180, "y": 180 },
+        "east=none,north=none,south=tall,west=none,up=true": { "model": "mcme:block/rust_spike_corbel" },
+        "east=none,north=none,south=tall,west=low,up=true": { "model": "mcme:block/rust_horizontal_spike_small" },
+        "east=none,north=none,south=tall,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=none,north=low,south=none,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_large", "y": 180 },
+        "east=none,north=low,south=none,west=low,up=true": { "model": "mcme:block/rust_horizontal_spike_thin", "y": 90 },
+        "east=none,north=low,south=none,west=tall,up=true": { "model": "mcme:block/rust_horizontal_spike_small", "y": 90 },
+        "east=none,north=low,south=low,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_small", "x": 180 },
+        "east=none,north=low,south=low,west=low,up=true": { "model": "mcme:block/rust_spike_corbel_extension", "y": 90 },
+        "east=none,north=low,south=low,west=tall,up=true": { "model": "mcme:block/rust_spike_corbel_top", "y": 90 },
+        "east=none,north=low,south=tall,west=none,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 270 },
+        "east=none,north=low,south=tall,west=low,up=true": { "model": "mcme:block/rust_pointy_spike_small", "y": 90 },
+        "east=none,north=low,south=tall,west=tall,up=true": { "model": "mcme:block/rust_corbel_large_top" },
+        "east=none,north=tall,south=none,west=none,up=true": { "model": "mcme:block/rust_spike_corbel", "y": 180 },
+        "east=none,north=tall,south=none,west=low,up=true": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "x": 180, "y": 270 },
+        "east=none,north=tall,south=none,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=none,north=tall,south=low,west=none,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 270, "y": 180 },
+        "east=none,north=tall,south=low,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large_diagonal", "y": 180 },
+        "east=none,north=tall,south=low,west=tall,up=true": { "model": "mcme:block/rust_metal_panel", "y": 90 },
+        "east=none,north=tall,south=tall,west=none,up=true": { "model": "block/replace_wall" },
+        "east=none,north=tall,south=tall,west=low,up=true": { "model": "block/replace_wall" },
+        "east=none,north=tall,south=tall,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=low,north=none,south=none,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_large", "y": 270 },
+        "east=low,north=none,south=none,west=low,up=true": { "model": "mcme:block/rust_pointy_spike_small", "x": 180, "y": 90 },
+        "east=low,north=none,south=none,west=tall,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 270, "y": 90 },
+        "east=low,north=none,south=low,west=none,up=true": { "model": "mcme:block/rust_horizontal_spike_thin", "y": 270 },
+        "east=low,north=none,south=low,west=low,up=true": { "model": "mcme:block/rust_spike_corbel_extension" },
+        "east=low,north=none,south=low,west=tall,up=true": { "model": "mcme:block/rust_wall_spike_large_diagonal", "y": 90 },
+        "east=low,north=none,south=tall,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "x": 180, "y": 90 },
+        "east=low,north=none,south=tall,west=low,up=true": { "model": "mcme:block/rust_spike_corbel_top" },
+        "east=low,north=none,south=tall,west=tall,up=true": { "model": "mcme:block/rust_metal_panel" },
+        "east=low,north=low,south=none,west=none,up=true": { "model": "mcme:block/rust_horizontal_spike_thin", "y": 180 },
+        "east=low,north=low,south=none,west=low,up=true": { "model": "mcme:block/rust_spike_corbel_extension", "y": 180 },
+        "east=low,north=low,south=none,west=tall,up=true": { "model": "mcme:block/rust_pointy_spike_small", "y": 180 },
+        "east=low,north=low,south=low,west=none,up=true": { "model": "mcme:block/rust_spike_corbel_extension", "y": 270 },
+        "east=low,north=low,south=low,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large_vert" },
+        "east=low,north=low,south=low,west=tall,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 90 },
+        "east=low,north=low,south=tall,west=none,up=true": { "model": "mcme:block/rust_wall_spike_large_diagonal" },
+        "east=low,north=low,south=tall,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 90, "y": 270 },
+        "east=low,north=low,south=tall,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=none,west=none,up=true": { "model": "mcme:block/rust_horizontal_spike_small", "y": 180 },
+        "east=low,north=tall,south=none,west=low,up=true": { "model": "mcme:block/rust_spike_corbel_top", "y": 180 },
+        "east=low,north=tall,south=none,west=tall,up=true": { "model": "mcme:block/rust_corbel_large_top", "y": 270 },
+        "east=low,north=tall,south=low,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_small", "y": 270 },
+        "east=low,north=tall,south=low,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 90, "y": 90 },
+        "east=low,north=tall,south=low,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=none,up=true": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=low,up=true": { "model": "block/replace_wall" },
+        "east=low,north=tall,south=tall,west=tall,up=true": [{ "model": "block/lapis_block_wedge", "y": 90 }, { "model": "block/lapis_block_wedge_2", "y": 90 }, { "model": "block/lapis_block_wedge_3", "y": 90 }, { "model": "block/lapis_block_wedge_4", "y": 90 }, { "model": "block/lapis_block_wedge_5", "y": 90 }],
+        "east=tall,north=none,south=none,west=none,up=true": { "model": "mcme:block/rust_spike_corbel", "y": 270 },
+        "east=tall,north=none,south=none,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 270, "y": 270 },
+        "east=tall,north=none,south=none,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=none,south=low,west=none,up=true": { "model": "mcme:block/rust_horizontal_spike_small", "y": 270 },
+        "east=tall,north=none,south=low,west=low,up=true": { "model": "mcme:block/rust_pointy_spike_small" },
+        "east=tall,north=none,south=low,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=none,south=tall,west=none,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=none,south=tall,west=low,up=true": { "model": "mcme:block/rust_corbel_large_top", "y": 90 },
+        "east=tall,north=none,south=tall,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=none,west=none,up=true": { "model": "mcme:block/rust_pointy_spike_small_diagonal", "x": 180 },
+        "east=tall,north=low,south=none,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large_diagonal", "y": 270 },
+        "east=tall,north=low,south=none,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=low,west=none,up=true": { "model": "mcme:block/rust_spike_corbel_top", "y": 270 },
+        "east=tall,north=low,south=low,west=low,up=true": { "model": "mcme:block/rust_wall_spike_large", "x": 90, "y": 180 },
+        "east=tall,north=low,south=low,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=tall,west=none,up=true": { "model": "mcme:block/rust_metal_panel", "y": 270 },
+        "east=tall,north=low,south=tall,west=low,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=low,south=tall,west=tall,up=true": [{ "model": "block/lapis_block_wedge" }, { "model": "block/lapis_block_wedge_2" }, { "model": "block/lapis_block_wedge_3" }, { "model": "block/lapis_block_wedge_4" }, { "model": "block/lapis_block_wedge_5" }],
+        "east=tall,north=tall,south=none,west=none,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=none,west=low,up=true": { "model": "mcme:block/rust_metal_panel", "y": 180 },
+        "east=tall,north=tall,south=none,west=tall,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=low,west=none,up=true": { "model": "mcme:block/rust_corbel_large_top", "y": 180 },
+        "east=tall,north=tall,south=low,west=low,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=low,west=tall,up=true": [{ "model": "block/lapis_block_wedge", "y": 180 }, { "model": "block/lapis_block_wedge_2", "y": 180 }, { "model": "block/lapis_block_wedge_3", "y": 180 }, { "model": "block/lapis_block_wedge_4", "y": 180 }, { "model": "block/lapis_block_wedge_5", "y": 180 }],
+        "east=tall,north=tall,south=tall,west=none,up=true": { "model": "block/replace_wall" },
+        "east=tall,north=tall,south=tall,west=low,up=true": [{ "model": "block/lapis_block_wedge", "y": 270 }, { "model": "block/lapis_block_wedge_2", "y": 270 }, { "model": "block/lapis_block_wedge_3", "y": 270 }, { "model": "block/lapis_block_wedge_4", "y": 270 }, { "model": "block/lapis_block_wedge_5", "y": 270 }],
+        "east=tall,north=tall,south=tall,west=tall,up=true": { "model": "mcme:block/rust_wall_spike_large_vert", "x": 180 }
+    }
 }

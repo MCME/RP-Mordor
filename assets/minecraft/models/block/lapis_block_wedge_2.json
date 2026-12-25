@@ -1,0 +1,6 @@
+{
+  "parent": "block/diagonal_wedge",
+  "textures": {
+    "side": "block/lapis_block_2"
+  }
+}

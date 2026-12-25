@@ -1,0 +1,7 @@
+{
+  "parent": "block/inventory/spike_upwards_small_parent",
+  "textures": {
+    "0": "block/waxed_oxidized_cut_copper",
+    "particle": "block/waxed_oxidized_cut_copper"
+  }
+}

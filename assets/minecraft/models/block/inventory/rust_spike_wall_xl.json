@@ -1,0 +1,9 @@
+{
+  "parent": "block/inventory/spike_wall_xl_parent",
+  "textures": {
+    "1": "block/rust_spike_middle",
+    "3": "block/rust_spike_side",
+    "4": "block/lapis_block",
+    "particle": "block/rust_blue_stained_glass_pane_ne_side"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "parent": "special-model-loader:builtin/obj",
-  "flip_v": true,
-  "model": "mcme:models/block/metal_arch.obj",
   "particle": "mcme:block/rusty_metal_composite",
+  "flip_v": true,
+  "mtl_override": "mcme:models/block/metal_arch.mtl",
+  "model": "mcme:models/block/metal_arch_parent.obj",
   "ambientocclusion": true
-  
 }
