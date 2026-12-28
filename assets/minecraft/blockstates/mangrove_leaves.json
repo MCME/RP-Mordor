@@ -56,23 +56,9 @@
 			{ "model": "block/cooking_pot_large_filled_2", "y": 180 },
 			{ "model": "block/cooking_pot_large_filled_2", "y": 270 }
 		    ],
-        "distance=3,persistent=true": {
-            "model": "block/replace_cutout",
-            "x": 90
-        },
-        "distance=4,persistent=true": {
-            "model": "block/replace_cutout",
-            "x": 90,
-            "y": 90
-        },
-        "distance=5,persistent=true": {
-            "model": "block/replace_cutout",
-            "x": 270
-        },
-        "distance=6,persistent=true": {
-            "model": "block/replace_cutout",
-            "x": 270,
-            "y": 90
-        }
+        "distance=3,persistent=true": { "model": "mcme:block/light_stone_brick_arrow_slit" },
+        "distance=4,persistent=true": { "model": "mcme:block/light_stone_brick_arrow_slit", "y": 90 },
+        "distance=5,persistent=true": { "model": "mcme:block/light_stone_brick_arrow_slit", "y": 180 },
+        "distance=6,persistent=true": { "model": "mcme:block/light_stone_brick_arrow_slit", "y": 270 }
     }
 }

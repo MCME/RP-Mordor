@@ -6593,6 +6593,160 @@
                     "type": "model",
                     "model": "block/inventory/lapis_block_wedge_upper"
                 }
+            },
+            {
+                "threshold": 1378,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_stone_brick_window"
+                }
+            },
+            {
+                "threshold": 1379,
+                "model": {
+                    "type": "model",
+                    "model": "block/light_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1380,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/light_stone_brick_arrow_slit"
+                }
+            },
+            {
+                "threshold": 1381,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_light_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1382,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_dark_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1383,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_darker_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1384,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_very_dark_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1385,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_green_stone_brick_window_bottom"
+                }
+            },
+            {
+                "threshold": 1386,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_light_stone_bricks_1x1arch"
+                }
+            },
+            {
+                "threshold": 1387,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_dark_stone_bricks_1x1arch"
+                }
+            },
+            {
+                "threshold": 1388,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_darker_stone_bricks_1x1arch"
+                }
+            },
+            {
+                "threshold": 1389,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_very_dark_stone_bricks_1x1arch"
+                }
+            },
+            {
+                "threshold": 1390,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_green_stone_bricks_1x1arch"
+                }
+            },
+            {
+                "threshold": 1391,
+                "model": {
+                    "type": "model",
+                    "model": "block/inventory/hanging_net"
+                }
+            },
+            {
+                "threshold": 1392,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_nsw"
+                }
+            },
+            {
+                "threshold": 1393,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_ewud"
+                }
+            },
+            {
+                "threshold": 1394,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_nes"
+                }
+            },
+            {
+                "threshold": 1395,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_red_mushroom_block_nsd"
+                }
+            },
+            {
+                "threshold": 1396,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_red_mushroom_block_ns"
+                }
+            },
+            {
+                "threshold": 1397,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_es"
+                }
+            },
+            {
+                "threshold": 1398,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_newu"
+                }
+            },
+            {
+                "threshold": 1399,
+                "model": {
+                    "type": "model",
+                    "model": "block/vertical_slab_brown_mushroom_block_nw"
+                }
             }
         ]
     }

@@ -1,5 +1,15 @@
 {
     "variants": {
+    "east=low,north=none,south=none,up=false,waterlogged=false,west=low": { "model": "block/light_stone_brick_window_bottom" },
+    "east=none,north=low,south=low,up=false,waterlogged=false,west=none": { "model": "block/light_stone_brick_window_bottom", "y": 90 },
+    "east=tall,north=low,south=low,up=false,waterlogged=false,west=tall": { "model": "block/dark_stone_brick_window_bottom" },
+    "east=low,north=tall,south=tall,up=false,waterlogged=false,west=low": { "model": "block/dark_stone_brick_window_bottom", "y": 90 },
+    "east=low,north=none,south=none,up=true,waterlogged=false,west=low": { "model": "block/darker_stone_brick_window_bottom" },
+    "east=none,north=low,south=low,up=true,waterlogged=false,west=none": { "model": "block/darker_stone_brick_window_bottom", "y": 90 },
+    "east=tall,north=low,south=low,up=true,waterlogged=false,west=tall": { "model": "block/very_dark_stone_brick_window_bottom" },
+    "east=low,north=tall,south=tall,up=true,waterlogged=false,west=low": { "model": "block/very_dark_stone_brick_window_bottom", "y": 90 },
+    "east=tall,north=none,south=none,up=true,waterlogged=false,west=tall": { "model": "block/green_stone_brick_window_bottom" },
+    "east=none,north=tall,south=tall,up=true,waterlogged=false,west=none": { "model": "block/green_stone_brick_window_bottom", "y": 90 },
 		"waterlogged=false,east=tall,north=low,south=none,west=none,up=false": [
 		{ "model": "block/pipe_corner", "x":90, "y":270 }
 		],

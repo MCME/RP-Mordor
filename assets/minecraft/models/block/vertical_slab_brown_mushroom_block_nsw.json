@@ -1,0 +1,8 @@
+{
+  "parent": "block/vertical_slab",
+  "textures": {
+    "bottom": "block/brown_mushroom_block_nsw",
+    "top": "block/brown_mushroom_block_nsw",
+    "side": "block/brown_mushroom_block_nsw"
+  }
+}
