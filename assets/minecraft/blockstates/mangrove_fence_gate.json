@@ -1,26 +1,30 @@
 {
     "variants": {
-        "facing=east,in_wall=false,open=false,powered=false": {
-            "model": "mcme:block/blade1x1"
-        },
-        "facing=north,in_wall=false,open=false,powered=false": {
-            "model": "mcme:block/blade1x1",
-            "y": 90,
-            "uvlock": true
-        },
-        "facing=west,in_wall=false,open=false,powered=false": {
-            "model": "mcme:block/blade1x1",
-            "y": 180,
-            "uvlock": true
-        },
-        "facing=south,in_wall=false,open=false,powered=false": {
-            "model": "mcme:block/blade1x1",
-            "y": 270,
-            "uvlock": true
-        },
-        "facing=east,in_wall=true,open=false,powered=false": {
-            "model": "mcme:block/blade1x1_arch"
-        },
+        "facing=east,in_wall=false,open=false,powered=false": [
+            { "model": "block/vertical_slab_red_mushroom_block_ns", "y": 270 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_2", "y": 270 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_3", "y": 270 }
+        ],
+        "facing=north,in_wall=false,open=false,powered=false": [
+            { "model": "block/vertical_slab_red_mushroom_block_ns", "y": 180 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_2", "y": 180 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_3", "y": 180 }
+        ],
+        "facing=west,in_wall=false,open=false,powered=false": [
+            { "model": "block/vertical_slab_red_mushroom_block_ns", "y": 90 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_2", "y": 90 },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_3", "y": 90 }
+        ],
+        "facing=south,in_wall=false,open=false,powered=false": [
+            { "model": "block/vertical_slab_red_mushroom_block_ns" },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_2" },
+            { "model": "block/vertical_slab_red_mushroom_block_ns_3" }
+        ],
+        "facing=east,in_wall=true,open=false,powered=false": [
+            { "model": "block/vertical_slab_brown_mushroom_block_es", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_2", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_3", "y": 270 }
+        ],
         "facing=north,in_wall=false,open=true,powered=false": [
 		{  "model": "block/vertical_slab_bamboo_mosaic"  },
 		{  "model": "block/vertical_slab_bamboo_mosaic_2"  },
@@ -45,21 +49,21 @@
 		{  "model": "block/vertical_slab_bamboo_mosaic_3", "y":270  },
 		{  "model": "block/vertical_slab_bamboo_mosaic_4", "y":270  }
 		],
-        "facing=north,in_wall=true,open=false,powered=false": {
-            "model": "mcme:block/blade1x1_arch",
-            "y": 90,
-            "uvlock": true
-        },
-        "facing=west,in_wall=true,open=false,powered=false": {
-            "model": "mcme:block/blade1x1_arch",
-            "y": 180,
-            "uvlock": true
-        },
-        "facing=south,in_wall=true,open=false,powered=false": {
-            "model": "mcme:block/blade1x1_arch",
-            "y": 270,
-            "uvlock": true
-        },
+        "facing=north,in_wall=true,open=false,powered=false": [
+            { "model": "block/vertical_slab_brown_mushroom_block_es", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_2", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_3", "y": 180 }
+        ],
+        "facing=west,in_wall=true,open=false,powered=false": [
+            { "model": "block/vertical_slab_brown_mushroom_block_es", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_2", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_3", "y": 90 }
+        ],
+        "facing=south,in_wall=true,open=false,powered=false": [
+            { "model": "block/vertical_slab_brown_mushroom_block_es" },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_2" },
+            { "model": "block/vertical_slab_brown_mushroom_block_es_3" }
+        ],
         "facing=north,in_wall=false,open=true,powered=true": [
 		{ "model": "block/vertical_slab_putrid_log"},
 		{ "model": "block/vertical_slab_putrid_log_2"},
@@ -124,49 +128,45 @@
         "facing=west,in_wall=true,open=true,powered=true": {
             "model": "block/pillar_top_half_blackest_east"
         },
-        "facing=east,in_wall=false,open=false,powered=true": {
-            "model": "mcme:block/blade1x1",
-            "x": 180
-        },
-        "facing=north,in_wall=false,open=false,powered=true": {
-            "model": "mcme:block/blade1x1",
-            "x": 180,
-            "y": 90,
-            "uvlock": true
-        },
-        "facing=west,in_wall=false,open=false,powered=true": {
-            "model": "mcme:block/blade1x1",
-            "x": 180,
-            "y": 180,
-            "uvlock": true
-        },
-        "facing=south,in_wall=false,open=false,powered=true": {
-            "model": "mcme:block/blade1x1",
-            "x": 180,
-            "y": 270,
-            "uvlock": true
-        },
-        "facing=east,in_wall=true,open=false,powered=true": {
-            "model": "mcme:block/blade1x1_arch",
-            "x": 180
-        },
-        "facing=north,in_wall=true,open=false,powered=true": {
-            "model": "mcme:block/blade1x1_arch",
-            "x": 180,
-            "y": 90,
-            "uvlock": true
-        },
-        "facing=west,in_wall=true,open=false,powered=true": {
-            "model": "mcme:block/blade1x1_arch",
-            "x": 180,
-            "y": 180,
-            "uvlock": true
-        },
-        "facing=south,in_wall=true,open=false,powered=true": {
-            "model": "mcme:block/blade1x1_arch",
-            "x": 180,
-            "y": 270,
-            "uvlock": true
-        }
+        "facing=east,in_wall=false,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_nw", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_2", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_3", "y": 270 }
+        ],
+        "facing=north,in_wall=false,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_nw", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_2", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_3", "y": 180 }
+        ],
+        "facing=west,in_wall=false,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_nw", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_2", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_3", "y": 90 }
+        ],
+        "facing=south,in_wall=false,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_nw" },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_2" },
+            { "model": "block/vertical_slab_brown_mushroom_block_nw_3" }
+        ],
+        "facing=east,in_wall=true,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_newu", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_2", "y": 270 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_3", "y": 270 }
+        ],
+        "facing=north,in_wall=true,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_newu", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_2", "y": 180 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_3", "y": 180 }
+        ],
+        "facing=west,in_wall=true,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_newu", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_2", "y": 90 },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_3", "y": 90 }
+        ],
+        "facing=south,in_wall=true,open=false,powered=true": [
+            { "model": "block/vertical_slab_brown_mushroom_block_newu" },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_2" },
+            { "model": "block/vertical_slab_brown_mushroom_block_newu_3" }
+        ]
     }
 }
